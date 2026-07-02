@@ -1,0 +1,113 @@
+(footprint "1X02_PP_HOLES_ONLY"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pogo Pins Connector - No Silk Outline\n\nSpecifications:\n\n• Pin count:2\n• Pin pitch:0.1\"\n\nExample device(s):\n\n• CONN_02")
+	(property "Reference" "REF**"
+		(at -1.27 -1.143 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "42d350fb-0c01-4449-9710-3a0c3e86de00")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "1X02_PP_HOLES_ONLY"
+		(at -1.27 1.778 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8bd9bd4d-48c0-49de-8748-4d41b1d8ad43")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15fead93-d885-40ca-8ad6-77d045ae5122")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da28baa5-8e16-4c0d-b3ad-30ff915002e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 0.635 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cc763b01-e600-49ae-962c-ca20d72f41b6")
+	)
+	(fp_circle
+		(center 2.54 0)
+		(end 3.175 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "93f50a49-8627-4645-a770-5681eaa46737")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1.4732 1.4732)
+		(drill 1.4732)
+		(layers "*.Cu" "*.Mask")
+		(uuid "7bcc11e2-5ca4-4deb-a4dd-ee405511f41b")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.54 0)
+		(size 1.4732 1.4732)
+		(drill 1.4732)
+		(layers "*.Cu" "*.Mask")
+		(uuid "35d71c8d-5a3b-4c4c-b562-0ab68c1c816a")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0 90)
+		(size 0.8128 0.8128)
+		(drill 0.889)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "30c2e6fa-073f-4770-a3db-70273b19c401")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0 90)
+		(size 0.8128 0.8128)
+		(drill 0.889)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "1ff0c6cd-4898-48e9-a8b8-7574e7be7179")
+	)
+	(embedded_fonts no)
+)

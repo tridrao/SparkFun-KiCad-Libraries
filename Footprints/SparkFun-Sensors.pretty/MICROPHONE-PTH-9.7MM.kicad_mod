@@ -1,0 +1,114 @@
+(footprint "MICROPHONE-PTH-9.7MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Microphone - 9.7 mm Diameter, PTH\n\nhttp://cdn.sparkfun.com/datasheets/Sensors/Sound/CEM-C9745JAD462P2.54R.pdf Datasheet\n\nSpecifications:\n\n• Pin Count: 2\n• Diameter: 9.7 mm\n\nDevices Using:\n\n• MIC")
+	(property "Reference" "REF**"
+		(at -5.08 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4590286b-ef3e-47eb-bc39-6ecedd7a6086")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "MICROPHONE-PTH-9.7MM"
+		(at 5.08 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f574964c-ff47-4afa-b9ec-7fbfb8a654b7")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b58dc01e-78a4-4f4e-89ce-408d1484effa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "081737d6-05f4-470f-8817-3aabf18ae618")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 4.85 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e18f0dee-e3e2-495c-8038-ebfb684233dc")
+	)
+	(fp_text user "-"
+		(at -1.386 2.93 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "80515df9-c27f-4c97-9477-fd517ed4e9d4")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "-"
+		(at -0.514 2.93 0)
+		(unlocked yes)
+		(layer "B.SilkS")
+		(uuid "b59bfdfe-f000-4900-80de-253e7ea58a3a")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(pad "GND" thru_hole circle
+		(at -2 1.27)
+		(size 1.6764 1.6764)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "8dc75fe3-e05c-47d8-b746-6251ddf58d50")
+	)
+	(pad "OUT" thru_hole circle
+		(at -2 -1.27)
+		(size 1.6764 1.6764)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "e40608f0-56a8-439e-8a34-63c3fcf55e98")
+	)
+	(embedded_fonts no)
+)

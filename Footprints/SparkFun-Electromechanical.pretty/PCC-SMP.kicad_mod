@@ -1,0 +1,221 @@
+(footprint "PCC-SMP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "The PCC connector from OMEGA is perfect for bringing thermocouple probes to printed circuit boards.")
+	(property "Reference" "REF**"
+		(at -5.08 3.81 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "7d843a33-7258-42f5-a8e2-ff74f1598c70")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "PCC-SMP"
+		(at -5.08 7.62 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1fb77e41-ecdf-430d-b072-e62e61927ad8")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2cc7e7c8-de4f-418a-ba7a-cc7006505f9f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "10ab9023-567c-4cbc-8938-d2d160013aba")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.747 -2.54)
+		(end -7.747 18.288)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b7198539-e033-406f-b611-df589ff4a75c")
+	)
+	(fp_line
+		(start -7.747 -2.54)
+		(end -2.54 -2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31b7e1ff-b44a-4bcd-8349-9a696a6dedd7")
+	)
+	(fp_line
+		(start -7.747 2.286)
+		(end -2.54 2.286)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "77e0f12a-5fb2-4705-b503-eca8bdda108e")
+	)
+	(fp_line
+		(start -7.747 18.288)
+		(end 7.747 18.288)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f7e1f3ec-2e25-4a5d-99a5-b68819ef37b7")
+	)
+	(fp_line
+		(start -2.54 -2.54)
+		(end -2.54 2.286)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b551dac5-bf4c-437a-bc94-8e06d3f1d57d")
+	)
+	(fp_line
+		(start -2.54 2.286)
+		(end 2.54 2.286)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d6a91028-969c-4f47-bdb2-e4c7c7c8114b")
+	)
+	(fp_line
+		(start 2.54 -2.54)
+		(end 2.54 2.286)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6b0b2b56-9464-439d-ab6e-03c37d0259cb")
+	)
+	(fp_line
+		(start 2.54 -2.54)
+		(end 7.747 -2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "594c62ca-5d62-4b7e-a20c-4f2600409497")
+	)
+	(fp_line
+		(start 2.54 2.286)
+		(end 7.747 2.286)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8fc6d9b8-f239-4a72-9990-f46f206929cb")
+	)
+	(fp_line
+		(start 7.747 -2.54)
+		(end 7.747 18.288)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b493b801-7430-4cca-865e-f9565a004e92")
+	)
+	(fp_text user "Connector\nThis\nSide"
+		(at 0 7.62 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "40d49311-f663-4014-acca-446389ed0d3f")
+		(effects
+			(font
+				(size 1.5113 1.5113)
+				(thickness 0.2667)
+			)
+		)
+	)
+	(fp_text user "1/4\" Tall"
+		(at 0 16.51 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2fe21d38-c55b-4673-bd48-3beae34882a6")
+		(effects
+			(font
+				(size 1.5113 1.5113)
+				(thickness 0.2667)
+			)
+		)
+	)
+	(pad "+" thru_hole circle
+		(at 6.858 0)
+		(size 2.667 2.667)
+		(drill 1.778)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "8fa43673-4e8e-4d01-9f1d-a3af5fd71489")
+	)
+	(pad "-" thru_hole circle
+		(at -6.858 0)
+		(size 2.667 2.667)
+		(drill 1.778)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "c0c6faa4-f678-4317-b2d3-b9b2811bc5b7")
+	)
+	(pad "CLIP1" thru_hole circle
+		(at -7.874 13.462)
+		(size 2.667 2.667)
+		(drill 1.778)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "9944169e-eb03-4624-87ba-5c340213a038")
+	)
+	(pad "CLIP2" thru_hole circle
+		(at 7.874 13.462)
+		(size 2.667 2.667)
+		(drill 1.778)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "bfa14041-109c-4443-8345-7d267484b01f")
+	)
+	(embedded_fonts no)
+)

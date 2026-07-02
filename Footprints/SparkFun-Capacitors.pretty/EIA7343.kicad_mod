@@ -1,0 +1,155 @@
+(footprint "EIA7343"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "EIA 7343 tantalum capacitor")
+	(property "Reference" "REF**"
+		(at 0 -2.667 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b0e894f6-2534-4fcb-b0c6-791911a177ad")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "EIA7343"
+		(at 0 2.667 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b7e439dd-9c09-4e15-8ca6-23157a1e763b")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d05c51df-ded1-49db-8142-1f964f7658af")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "42193cd4-43cb-40f8-a93d-293d86ad66e8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5 -2.5)
+		(end -5 2.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7570708c-b6a5-43e3-8edd-e305a629105b")
+	)
+	(fp_line
+		(start -5 -2.5)
+		(end -2 -2.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ece9de54-bcbb-42bf-800a-714d3c878e8f")
+	)
+	(fp_line
+		(start -5 2.5)
+		(end -2 2.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a803b33-d093-4060-b829-96297013c182")
+	)
+	(fp_line
+		(start 2 -2.5)
+		(end 4 -2.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "74c09935-bb87-496e-a97b-5dde11cbf88c")
+	)
+	(fp_line
+		(start 4 -2.5)
+		(end 5 -1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc101ce1-f7cb-4caa-92d3-8ce57fb92546")
+	)
+	(fp_line
+		(start 4 2.5)
+		(end 2 2.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "12fa0139-32c6-4e0a-86e4-2a375cb8cb84")
+	)
+	(fp_line
+		(start 5 -1.5)
+		(end 5 1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a651b15-ebab-4431-8cae-68fd584e8bff")
+	)
+	(fp_line
+		(start 5 1.5)
+		(end 4 2.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9108f289-a50a-47ca-9103-2a5b2dc24b07")
+	)
+	(pad "A" smd rect
+		(at 3.17 0 180)
+		(size 2.55 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "4ac64dba-d63f-461c-a872-f57bdfeaa078")
+	)
+	(pad "C" smd rect
+		(at -3.17 0 180)
+		(size 2.55 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "0319e85f-15f7-4202-b4cc-c47623e18bea")
+	)
+	(embedded_fonts no)
+)

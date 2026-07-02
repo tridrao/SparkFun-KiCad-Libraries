@@ -1,0 +1,150 @@
+(footprint "SMA-THREADED-KEYED_WITH-STOP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "89eb0709-0ac2-40f4-ad4a-554ed72b5c12")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "eae5be2c-f043-436b-9068-f73edd608e67")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "249e0935-5ff7-4608-a193-f614985a29ca")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff20e76e-f42e-4472-8870-4ad97d6eeb53")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 2.54 0)
+		(stroke
+			(width 5.08)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Mask")
+		(uuid "250d158b-6315-44d0-868a-ce3f8d387f85")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.54 0)
+		(stroke
+			(width 5.08)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.Mask")
+		(uuid "9f5aa1dd-6937-4f7e-b0fe-02588e512bb2")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 5.08 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "bd999fae-e89e-44d1-be1f-adc8b359bbc1")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 5.08 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c0abc755-60aa-4cd8-b996-10cbfbf57999")
+	)
+	(fp_line
+		(start 2.7 -1.7)
+		(end 2.7 1.7)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5014c14f-98bb-467f-b3f9-92d3bacdacf8")
+	)
+	(fp_arc
+		(start 2.7 1.7)
+		(mid -3.186083 0)
+		(end 2.7 -1.7)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "442d6f52-75ee-439b-853b-aa8d12b9ccd6")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 5.08 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f0ab5e63-4bbb-405d-b71c-81f5c635b638")
+	)
+	(fp_text user "Route\nOut"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d6d0992d-3276-4101-aa6e-abc0745f7576")
+		(effects
+			(font
+				(size 0.6477 0.6477)
+				(thickness 0.1143)
+			)
+		)
+	)
+	(fp_text user "Anti-Slip Washer"
+		(at 0 3.81 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "95ca98ae-c522-4d5f-81c8-54f3adac6769")
+		(effects
+			(font
+				(size 0.2159 0.2159)
+				(thickness 0.0381)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

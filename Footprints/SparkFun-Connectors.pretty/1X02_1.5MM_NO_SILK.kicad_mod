@@ -1,0 +1,101 @@
+(footprint "1X02_1.5MM_NO_SILK"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Plated Through Hole - No Silk Outline\n\nSpecifications:\n\n• Pin count:2\n• Pin pitch:1.5mm")
+	(property "Reference" "REF**"
+		(at -1.27 -1.397 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "96d1f46c-7468-4b32-8037-8cc288e66f80")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "1X02_1.5MM_NO_SILK"
+		(at -1.27 2.032 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3789ff79-f013-4326-b4c0-b2d4c4951b2e")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "249f53ec-ba98-4cd2-b6e4-c92f705a0a62")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff2563bc-dca9-43d7-8f47-2700b7d9df08")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0.254 -0.254) (xy -0.254 -0.254) (xy -0.254 0.254) (xy 0.254 0.254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "48e82641-7e87-4dd0-a97b-b3a4c8a97652")
+	)
+	(fp_poly
+		(pts
+			(xy 1.754 -0.254) (xy 1.246 -0.254) (xy 1.246 0.254) (xy 1.754 0.254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "e91f7a2b-da01-4285-8c0a-f0493626ead1")
+	)
+	(pad "1" thru_hole circle
+		(at 1.5 0 270)
+		(size 1.25 1.25)
+		(drill 0.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "7f7e0003-2e57-4228-8f2c-b965f15b232b")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0 270)
+		(size 1.25 1.25)
+		(drill 0.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "82eed3f8-c49f-4a14-aebc-e62903efdf70")
+	)
+	(embedded_fonts no)
+)

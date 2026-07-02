@@ -1,0 +1,204 @@
+(footprint "TRIMPOT-SMD-5MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Trimpot - SMD, 5mm Square, Closed-Frame\n\nUsed on e.g. https://www.sparkfun.com/products/13613 IOIO-OTG - V2.2\n\nhttp://www.vishay.com/docs/51008/ts53.pdf Datasheet (TS53YL502MR10)")
+	(property "Reference" "REF**"
+		(at -2.794 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c8b9b08a-cddb-41d2-ab08-93403e0ce1dd")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "TRIMPOT-SMD-5MM"
+		(at 2.794 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "910d59c1-4c4e-4f78-bae0-c561b6f60d7c")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e4d09f1b-f60f-4600-88aa-675399481cdf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "845c1237-d4c2-41d0-8aac-63b26ce74cd3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.6 -2.96)
+		(end -2.6 -1.56)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a9997916-8896-428b-a90e-617f58d634db")
+	)
+	(fp_line
+		(start -2.6 2.24)
+		(end -2.6 1.54)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "da083282-c8ed-49c7-a90f-5bf871f5d781")
+	)
+	(fp_line
+		(start -2.093981 2.24)
+		(end -2.6 2.24)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8f74041-5ad9-45e9-a897-cc3826e0a1e7")
+	)
+	(fp_line
+		(start -1.4 -2.96)
+		(end -2.6 -2.96)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "973ceb2c-cba0-4875-a3ca-6adb4f3b31ec")
+	)
+	(fp_line
+		(start 1.409221 -2.96)
+		(end 2.6 -2.96)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c4f85731-5762-4996-a757-2af23fb10a7a")
+	)
+	(fp_line
+		(start 2.1 2.24)
+		(end 2.6 2.24)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "580d2d20-9349-43e2-b310-5d01acc89c99")
+	)
+	(fp_line
+		(start 2.6 -2.96)
+		(end 2.6 -1.56)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f6adefb9-fb7f-47cb-beb4-bf33e200b316")
+	)
+	(fp_line
+		(start 2.6 2.24)
+		(end 2.6 1.54)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7b007818-63e8-4483-bee4-e0a66fe5c254")
+	)
+	(fp_line
+		(start -2.5 -2.86)
+		(end 2.5 -2.86)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "92ed8fc6-58d7-4040-b784-3ea0f31dd5ae")
+	)
+	(fp_line
+		(start -2.5 2.14)
+		(end -2.5 -2.86)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "abfea19a-f2d7-416c-8a60-d84619bb6d77")
+	)
+	(fp_line
+		(start 2.5 -2.86)
+		(end 2.5 2.14)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dba2b64c-fe8d-4e81-8e17-93bfb20ff076")
+	)
+	(fp_line
+		(start 2.5 2.14)
+		(end -2.5 2.14)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e7c89f9f-e3e1-4de3-be59-497928b9807c")
+	)
+	(pad "A" smd rect
+		(at 1.15 2.54)
+		(size 1.3 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "5f33d054-5478-40ae-a5d1-5b504d732b7d")
+	)
+	(pad "B" smd rect
+		(at 0 -3.2385 270)
+		(size 2 1.4016)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "bfd1aa75-243d-4476-bcaf-969c23ea0e74")
+	)
+	(pad "C" smd rect
+		(at -1.15 2.54)
+		(size 1.3 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "4850d651-ed2a-436d-a499-c69b608d835e")
+	)
+	(embedded_fonts no)
+)

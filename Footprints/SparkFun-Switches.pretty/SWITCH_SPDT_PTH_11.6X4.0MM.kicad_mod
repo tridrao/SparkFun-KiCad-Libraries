@@ -1,0 +1,127 @@
+(footprint "SWITCH_SPDT_PTH_11.6X4.0MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SPDT PTH Slide Switch\n\nSingle-pole, double-throw (SPDT) switch.\n\nhttps://www.sparkfun.com/datasheets/Components/Buttons/P040040c.pdf Dimensional Drawing")
+	(property "Reference" "REF**"
+		(at -2.413 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "287ef3fe-5978-4955-8a4f-3e5f357234f5")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "SWITCH_SPDT_PTH_11.6X4.0MM"
+		(at 2.413 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "875b73a3-d9b1-4bc6-86f4-32dffe173e8a")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f54c753-1138-452a-8fb3-9bd8633fc8cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ede37fb4-cf93-40d4-b686-011a2bb41d4a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.175 -5.815)
+		(end -2.175 5.815)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5061b311-d206-4b54-8a27-cbcf170f8df5")
+	)
+	(fp_line
+		(start -2.175 5.815)
+		(end 2.175 5.815)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5b10f13f-62cd-4f27-93ae-76f6213d0fe6")
+	)
+	(fp_line
+		(start 2.175 -5.815)
+		(end -2.175 -5.815)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "faccd868-63e3-4f78-bb8c-c90f46367cc7")
+	)
+	(fp_line
+		(start 2.175 5.815)
+		(end 2.175 -5.815)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cc909eb7-06fd-4171-b569-cd7dbf3b17c9")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -2.54)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "eec5b7bf-d2d6-4d4d-9a95-4b8ec8db207f")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "e78514ea-7fd3-4b95-b1c7-f4ff95daac34")
+	)
+	(pad "3" thru_hole circle
+		(at 0 2.54)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "7624cbc0-5ea0-46e6-a7f4-4c45070f18e4")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,80 @@
+(footprint "2PT_GND_TIE_SMALL"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "d597845c-d84b-405a-b23a-2074e0891ff7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "e95da342-dd36-447e-8281-3b47fbe78f87")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b340ef55-4d2d-4237-ac01-05b3ea44005a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6889147a-a135-4b54-b98e-ed8a6cb1f14d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -0.3)
+		(end 0 0.3)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "635d3af7-08c4-418e-90f3-af31230bdd72")
+	)
+	(pad "P$1" smd rect
+		(at 0 -0.3)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(zone_connect 2)
+		(thermal_bridge_angle 0)
+		(uuid "a038dc2b-cda3-47f0-a016-08a763b17757")
+	)
+	(pad "P$2" smd rect
+		(at 0 0.3)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(zone_connect 2)
+		(thermal_bridge_angle 0)
+		(uuid "34b84f6b-1d0c-42d0-b570-00638e466a78")
+	)
+	(embedded_fonts no)
+)

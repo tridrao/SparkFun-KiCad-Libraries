@@ -1,0 +1,3893 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "BATTERY-12MM_PTH"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON_12MM_PTH"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-12MM_PTH_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "GND"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "VCC@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-12MM_SMD"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON_12MM"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-12MM_SMD_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "GND"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "PWR@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-12MM_SMD_BOTH_PWR_PADS"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON_12MM"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-12MM_SMD_BOTH_PWR_PADS_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "GND"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "PWR@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "PWR@2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-18650"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTERY_18650-HOLDER"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-18650_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "GND@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "PWR@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-20MM_PTH"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCOM_20MM_PTH"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-20MM_PTH_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-20MM_PTH_KIT"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCOM_20MM_PTH_KIT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-20MM_PTH_KIT_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-20MM_SMD"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON_20MM"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-20MM_SMD_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-20MM_SMD_4LEGS"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON_20MM_4LEGS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-20MM_SMD_4LEGS_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "NEGATIVE"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "POSITIVE@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "POSITIVE@2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "POSITIVE@3"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "POSITIVE@4"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-20MM_SMD_4LEGS_OVERPASTE"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON_20MM_4LEGS_OVERPASTE"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-20MM_SMD_4LEGS_OVERPASTE_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-20MM_SMD_4LEGS_OVERPASTE_INNER"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON_20MM_4LEGS_OVERPASTE_INNER"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-20MM_SMD_4LEGS_OVERPASTE_INNER_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-24.5MM_PTH"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON_24.5MM_PTH"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-24.5MM_PTH_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-6.8MM_SMD"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON-6.8MM"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-6.8MM_SMD_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-9V"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTCON_9V"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-9V_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-AA"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTERY-AA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-AA_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "GND@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "PWR@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-AA-HOLDER_KIT"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTERY-AA-HOLDER-KIT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-AA-HOLDER_KIT_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "N"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "P"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-AAA"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTERY-AAA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-AAA_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "GND@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "PWR@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-AAA_KIT"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTERY-AAA-KIT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-AAA_KIT_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "GND@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "PWR@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "BATTERY-AA_KIT"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:BATTERY-AA-KIT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery - Single Cell\n\nA variety of battery chemistries, sizes, and footprints.\n\nDevice List:\n\n• 20MM_PTH -  https://www.sparkfun.com/products/783 Coin Cell Battery Holder - 20mm (PTH)\n• 20MM_PTH_KIT-  http://www.sparkfun.com/products/783 Coin Cell battery Holder - 20 mm (PTH) kit version with special mask\n• 6.8MM_PTH -  https://www.digikey.com/product-detail/en/seiko-instruments/MS621FE-FL11E/728-1057-ND/1889208?WT.srch=1&gclid=CNOQ5a6LzdQCFZS2wAodXCkE0g Coin Cell Battery Holder - 6.8MM(SMD)\n• 12MM_SMD -  https://www.sparkfun.com/products/10592 Coin Cell Battery Holder - 12mm (SMD)\n• 12MM_PTH - https://www.sparkfun.com/products/7948 Coin Cell Battery Holder - 12mm (PTH)\n• 20MM_SMD -  20mm Coin Cell Battery Holder (SMD) (2 legs)\n\n• Used on the https://www.sparkfun.com/products/11734 Big Time Watch Kit\n\n• 20MM_SMD_4LEGS -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD)\n• 20MM_SMD_4LEGS_OVERPASTE -  https://www.sparkfun.com/products/11892 Coin Cell Battery Holder - 20mm (SMD) (Over-paste on the legs)\n• 24.5MM_PTH -  https://www.sparkfun.com/products/8863 Coin Cell Battery Holder - 24.5mm (PTH)\n• 9V -  9V Battery Holder - PC Mount\n\n• Used on the https://www.sparkfun.com/products/11177 SparkFun SparkPunk Sound Kit  and https://www.sparkfun.com/products/12707 SparkFun SparkPunk Sequencer Kit\n\n• 18650 -  https://www.sparkfun.com/products/13113 Battery Holder - 18650 (PTH)\n• AA -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n• AAA -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n• AA_KIT -  https://www.sparkfun.com/products/7949 Battery Holder - 1xAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board.\n\n• AAA_KIT -  https://www.sparkfun.com/products/12718 Battery Holder - 1xAAA (PTH)\n\n• Special kit package - pads only have exposed copper on one side of the board."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BATTERY-AA_KIT_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "GND@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "PWR@1"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "LIPO-OUTLINE100"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:LIPO-110"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LiPo Battery Outlines\n\nOutlines for common LiPo batteries sold by SparkFun.\n\n(Note: no terminals or connection points, just the dimensions.)\n\nSparkFun Products\n\n• https://www.sparkfun.com/products/13853 Polymer Lithium Ion Battery - 110mAh (PRT-13853)\n• https://www.sparkfun.com/products/13813 Polymer Lithium Ion Battery - 1000mAh (PRT-13813)\n• https://www.sparkfun.com/products/8483 Polymer Lithium Ion Battery - 2000mAh (PRT-08483)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LIPO-OUTLINE100_1_0"
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 5.08 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 2.54) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 0) (xy 0 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "Lipo"
+				(at 0.635 0.635 0)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "LIPO-OUTLINE1000"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:LIPO-1000"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LiPo Battery Outlines\n\nOutlines for common LiPo batteries sold by SparkFun.\n\n(Note: no terminals or connection points, just the dimensions.)\n\nSparkFun Products\n\n• https://www.sparkfun.com/products/13853 Polymer Lithium Ion Battery - 110mAh (PRT-13853)\n• https://www.sparkfun.com/products/13813 Polymer Lithium Ion Battery - 1000mAh (PRT-13813)\n• https://www.sparkfun.com/products/8483 Polymer Lithium Ion Battery - 2000mAh (PRT-08483)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LIPO-OUTLINE1000_1_0"
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 5.08 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 2.54) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 0) (xy 0 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "Lipo"
+				(at 0.635 0.635 0)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "LIPO-OUTLINE2000"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:LIPO-2000"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LiPo Battery Outlines\n\nOutlines for common LiPo batteries sold by SparkFun.\n\n(Note: no terminals or connection points, just the dimensions.)\n\nSparkFun Products\n\n• https://www.sparkfun.com/products/13853 Polymer Lithium Ion Battery - 110mAh (PRT-13853)\n• https://www.sparkfun.com/products/13813 Polymer Lithium Ion Battery - 1000mAh (PRT-13813)\n• https://www.sparkfun.com/products/8483 Polymer Lithium Ion Battery - 2000mAh (PRT-08483)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LIPO-OUTLINE2000_1_0"
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 5.08 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 2.54) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 0) (xy 0 0)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "Lipo"
+				(at 0.635 0.635 0)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "RELOWABLE_BATTERY_ML414H"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:ML414H_IV01E"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SEIKO Reflowable Lithium Batteries"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "RELOWABLE_BATTERY_ML414H_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "RELOWABLE_BATTERY_MS421R"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 0 4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 -4.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "SparkFun-Batteries:MS421R_IV03E"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SEIKO Reflowable Lithium Batteries"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "RELOWABLE_BATTERY_MS421R_1_0"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -1.524 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 3.81) (xy -1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.81) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0.4064)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin power_in line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "+"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+				(number "-"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

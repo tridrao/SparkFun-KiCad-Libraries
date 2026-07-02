@@ -1,0 +1,197 @@
+(footprint "LIPO-2000"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2000mAh Lithium Polymer (LiPo) Battery Outline\n\nhttps://www.sparkfun.com/products/8483 Product Page\n\nDevices Using\n\n• LIPO-OUTLINE")
+	(property "Reference" "REF**"
+		(at -0.254 -27.94 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "39478efb-7ce1-482e-a284-2577d0acecfe")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "LIPO-2000"
+		(at 0.254 -27.94 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2646693d-fdb7-4b88-a96d-659993853d93")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6991bb11-5875-4c14-ba7d-79a7d2279e9f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "edb21166-a5cd-4ab1-aeb8-c98bf3c16d32")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.54 -33.02)
+		(end 0 -33.02)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a6a19da2-cf21-418a-a625-540d87f4ea7c")
+	)
+	(fp_line
+		(start -2.54 -31.75)
+		(end -2.54 -33.02)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "49ac0370-4a59-4100-81d2-bd4fb39f5bb8")
+	)
+	(fp_line
+		(start -2.54 -24.13)
+		(end 0 -24.13)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e65a8c54-5123-4663-8cae-90021352e44e")
+	)
+	(fp_line
+		(start -2.54 -22.86)
+		(end -2.54 -24.13)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "212103e8-a9f7-4763-b670-74642c6cff9b")
+	)
+	(fp_line
+		(start 0 -54.61)
+		(end 62.23 -54.61)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9b24141d-df51-44df-beb8-07278659dd63")
+	)
+	(fp_line
+		(start 0 -33.02)
+		(end 0 -54.61)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a00f4f0-0d3c-40f0-99ed-04fe5aefbda1")
+	)
+	(fp_line
+		(start 0 -31.75)
+		(end -2.54 -31.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5583739c-0d88-4136-b790-b6638b107b15")
+	)
+	(fp_line
+		(start 0 -31.75)
+		(end 0 -33.02)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "096e2665-d3b8-4115-947d-01b17b7a812a")
+	)
+	(fp_line
+		(start 0 -24.13)
+		(end 0 -31.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d6ee383f-7d56-4024-9cb9-6b6ac4137154")
+	)
+	(fp_line
+		(start 0 -22.86)
+		(end -2.54 -22.86)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "44c6fcb5-c494-4628-b9c1-ee6cc2b6bb47")
+	)
+	(fp_line
+		(start 0 -22.86)
+		(end 0 -24.13)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0af4f645-efd8-4ba3-b94e-a4c00b11fcc1")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0 -22.86)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c47c7bce-caca-4dc0-97d8-cd5f7651ac78")
+	)
+	(fp_line
+		(start 62.23 -54.61)
+		(end 62.23 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "408f3f00-1a72-4ee2-b15c-ff583034e609")
+	)
+	(fp_line
+		(start 62.23 0)
+		(end 0 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "79b5673a-3d61-4621-8a6c-20f2ff76e9f8")
+	)
+	(embedded_fonts no)
+)

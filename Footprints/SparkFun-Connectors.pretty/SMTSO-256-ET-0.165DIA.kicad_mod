@@ -1,0 +1,122 @@
+(footprint "SMTSO-256-ET-0.165DIA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SMTSO-256-ET Flush Mount Nut .165 drill\nFits 4-40 Screws.\n\nSpecifications:\n\n• Pin count: 1\n\nExample device(s):\n\n• CONN_01")
+	(property "Reference" "REF**"
+		(at -1.397 -3.302 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cf183d16-e1ea-4ae4-9a3c-fb1db24aebf3")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "SMTSO-256-ET-0.165DIA"
+		(at -1.524 3.937 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a7fcdf27-0480-4335-b155-1b41bfc8e9ac")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f646fbba-8dc0-4ebb-aec1-1e0ee0e44b71")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e60513b5-6940-40ee-83a8-9c020679b5bc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_arc
+		(start -2.286 -1.016)
+		(mid -1.768905 -1.768905)
+		(end -1.016 -2.286)
+		(stroke
+			(width 1.016)
+			(type solid)
+		)
+		(layer "F.Paste")
+		(uuid "e333110a-e024-494b-84db-04894bc9680a")
+	)
+	(fp_arc
+		(start -1.016 2.286)
+		(mid -1.768905 1.768905)
+		(end -2.286 1.016)
+		(stroke
+			(width 1.016)
+			(type solid)
+		)
+		(layer "F.Paste")
+		(uuid "54533683-a2b1-4e0d-834f-91726d63d3be")
+	)
+	(fp_arc
+		(start 1.016 -2.286)
+		(mid 1.768905 -1.768905)
+		(end 2.286 -1.016)
+		(stroke
+			(width 1.016)
+			(type solid)
+		)
+		(layer "F.Paste")
+		(uuid "0c94227b-31e8-45c4-afa9-6d2f8be55494")
+	)
+	(fp_arc
+		(start 2.286 1.016)
+		(mid 1.768905 1.768905)
+		(end 1.016 2.286)
+		(stroke
+			(width 1.016)
+			(type solid)
+		)
+		(layer "F.Paste")
+		(uuid "7bd80182-6fa0-47be-9c46-9a415d65c11e")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.016 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a3233099-76a9-4d28-9f82-4c14d433a212")
+	)
+	(pad "P$1" thru_hole circle
+		(at 0 0)
+		(size 6.1976 6.1976)
+		(drill 4.191)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "9709ff09-9427-485a-a671-9a7f9c28ad18")
+	)
+	(embedded_fonts no)
+)

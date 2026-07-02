@@ -1,0 +1,86 @@
+(footprint "USB-SOLDER-PADS"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "d47d03ae-5220-4f06-87a7-b045ba176431")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ef175ee5-8f1d-4d56-bcfe-2d6e25196a49")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cbe02ef6-9e63-4c83-a6ce-938409a8d91b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c553435-4470-4e25-b53e-6d6e7018f5a0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "D+" smd rect
+		(at 0 0.889)
+		(size 3 0.9)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "75d8b631-5bd2-48b2-8609-b70376386053")
+	)
+	(pad "D-" smd rect
+		(at 0 -0.889)
+		(size 3 0.9)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "30f9066c-80e2-488a-bd51-b3a04d9200ab")
+	)
+	(pad "GND" smd rect
+		(at 0 2.667)
+		(size 3 0.9)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "0c6e706c-a59c-4694-abbf-a9975c989b9e")
+	)
+	(pad "VBUS" smd rect
+		(at 0 -2.667)
+		(size 3 0.9)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "fc157772-b91e-471f-987c-6e36f688b56c")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,96 @@
+(footprint "SMA-EDGE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SMA Antenna Connector\n\nThis is a footprint for an edge mount RF antenna. Works pretty well with SMA type connectors but may also work with other edge mount RF connectors. Keep in mind, these edge mount connectors assume you are using a 0.062\" PCB thickness.")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "e2d6efd4-8198-4897-b4b9-90ee87ddf555")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d78d30cc-7709-4f12-afc3-e83ea9b1edf0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa154e6e-fa31-4394-adbe-aa064aa3fc62")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5cac1de4-ad1e-48e8-872d-2ba338da54cc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "GND@0" smd rect
+		(at 0 0)
+		(size 1.524 4.064)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "c4af79a7-94d4-4e03-833d-4ec48dd5ad62")
+	)
+	(pad "GND@1" smd rect
+		(at 5.08 0)
+		(size 1.524 4.064)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "e0ef9144-3ab3-40d2-a468-6eea67b18341")
+	)
+	(pad "GND@2" smd rect
+		(at 0 0)
+		(size 1.524 4.064)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "67f25701-73ea-44bc-a241-72a70cc24456")
+	)
+	(pad "GND@3" smd rect
+		(at 5.08 0)
+		(size 1.524 4.064)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "0578bb93-db97-4fac-9ce5-c95e5a2e6689")
+	)
+	(pad "SIG" smd rect
+		(at 2.54 0)
+		(size 1.524 4.064)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "dec8b517-2175-4035-ae2a-519cef61c393")
+	)
+	(embedded_fonts no)
+)

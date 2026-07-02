@@ -1,0 +1,192 @@
+(footprint "MS421R_IV03E"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SEIKO MS421R Reflowable Lithium Battery\n\nML414H is a rechargeable, coin type battery with features such as Pb-free reflowable (Peak temperature: 260 C) and high temperature heat resistance.\n\n• 3.3V\n• 1.5mAH\n• 4.8mm Diameter\n• 10uA Discharge Rater\n\nhttps://media.digikey.com/pdf/Data%20Sheets/Seiko%20Instruments%20PDFs/MS421R_MS621R_DS.pdf Datasheet")
+	(property "Reference" "REF**"
+		(at -1.016 -2.921 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5d40e70a-82ac-4005-9df4-e97f1e630efc")
+		(effects
+			(font
+				(size 0.35052 0.35052)
+				(thickness 0.03048)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "MS421R_IV03E"
+		(at -1.016 3.302 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5f53be98-c851-45d8-a8e3-323950172311")
+		(effects
+			(font
+				(size 0.35052 0.35052)
+				(thickness 0.03048)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ccd2367e-8d32-4d74-ac66-b8aeeab1ccfc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6acdabe3-76a7-490c-8086-5ca09357c777")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 2.705 -0.219645) (xy 0.219645 -2.705) (xy 2.705 -2.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "900bf193-1f13-42de-a68e-7912fe2d66fb")
+	)
+	(fp_poly
+		(pts
+			(xy 2.705 -0.219645) (xy 0.219645 -2.705) (xy 2.705 -2.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "c7e537a6-06ec-47d0-8c6a-90249101aca1")
+	)
+	(fp_poly
+		(pts
+			(xy -1.5 2.7) (xy 2.7 2.7) (xy 2.7 1) (xy -1.5 1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "d75336e8-7d40-4d9b-ae8e-e4f06a6c3da2")
+	)
+	(fp_arc
+		(start -1.752599 1.625602)
+		(mid -2.167967 -1.045069)
+		(end 0.1778 -2.3876)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c0ca0d84-bdbf-41d9-b1df-b878f524398e")
+	)
+	(fp_arc
+		(start 2.3876 -0.3302)
+		(mid 2.42159 0.252132)
+		(end 2.260599 0.8128)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "12196462-7ca0-4990-b45e-f1de39746d0a")
+	)
+	(fp_poly
+		(pts
+			(xy 2.705 -0.219645) (xy 0.219645 -2.705) (xy 2.705 -2.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "37bc2ad9-847c-4b6d-83c1-d90516435489")
+	)
+	(fp_poly
+		(pts
+			(xy -1.5 2.7) (xy 2.7 2.7) (xy 2.7 1) (xy -1.5 1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "57dd227a-5575-4a05-a0ca-3cdcb0b2c506")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.4 0)
+		(stroke
+			(width 0.0508)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b8b190c9-cf29-4451-b153-05694b6d18f6")
+	)
+	(fp_poly
+		(pts
+			(xy 2.41 -0.775858) (xy 0.775858 -2.41) (xy 2.41 -2.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "97fe1aff-e911-4a5c-b104-1dc39d5af06d")
+	)
+	(fp_poly
+		(pts
+			(xy 2.41 2.41) (xy -1.11 2.41) (xy -1.11 1) (xy 2.41 1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "92463c67-7f98-4862-8b33-320ba4adb834")
+	)
+	(pad "+" smd rect
+		(at 2.022 -2.032)
+		(size 1 1)
+		(layers "F.Cu")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "8904428c-984a-4dd9-b606-700357e02dd8")
+	)
+	(pad "-" smd rect
+		(at 0.6 1.85)
+		(size 4.2 1.7)
+		(layers "F.Cu")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "8aec5618-48b8-4d78-b679-e469b280b4d5")
+	)
+	(embedded_fonts no)
+)

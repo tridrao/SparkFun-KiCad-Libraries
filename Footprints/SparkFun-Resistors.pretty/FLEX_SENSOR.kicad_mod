@@ -1,0 +1,69 @@
+(footprint "FLEX_SENSOR"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Spectra Symbol Flex Sensor (2.2\", 4.5\") - A flexible resistor that changes its resistance as it bends.\n\nA footprint for the 2.2\" and 4.5\" flex sensors that allows them to be attached to PCB for more durabiility\n\nSparkFun Products:\n\n• 4.5\" Flex Sensor\n• 2.2\" Flex Sensor")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "7599a026-8fc0-49d6-96de-8073d53e68d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5d1807eb-cc0b-4bc7-96c7-077e175be83c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1222b460-7f13-4a68-8761-c8d6d34e0a55")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4abe2e5a-514e-43cc-b12a-7c8093252412")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "P$1" smd rect
+		(at -1.27 1.27)
+		(size 1.27 5.08)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "fb796aff-df21-45de-9af6-c9c26eec94a1")
+	)
+	(pad "P$2" smd rect
+		(at 1.27 1.27 180)
+		(size 1.27 5.08)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "fe181218-11e2-4d6d-81f2-25dd9311f184")
+	)
+	(embedded_fonts no)
+)

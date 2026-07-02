@@ -1,0 +1,251 @@
+(footprint "SLIDER-MEDIUM-KIT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Slide Potentiometer - PTH, 30mm Travel (KIT Variant)\n\n10k linear slide pot with 30mm travel.\n\nhttp://cdn.sparkfun.com/datasheets/Components/Switches/C-31-.pdf Datasheet (C3031N-1A2-B10K-GP)\n\nWarning: This is the KIT version of this package. This package has a smaller diameter top stop mask, which doesn't cover the diameter of the pad. This means only the bottom side of the pads' copper will be exposed. You'll only be able to solder to the bottom side.")
+	(property "Reference" "REF**"
+		(at 0 -4.953 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "55b1db5f-988b-4154-b477-b6283842a800")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "SLIDER-MEDIUM-KIT"
+		(at 0 -4.572 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "22878dfe-3b6a-4f02-b680-f421312140b2")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3b348da3-5ae0-4325-bdf1-63baa50ef3e8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e6ebfcc1-187e-487d-8a06-576da8879a63")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -21.65 -2)
+		(end -21.35 -2)
+		(stroke
+			(width 0.6)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "f3c89ca8-ec6f-42ca-bb9a-74c3e8e712e1")
+	)
+	(fp_circle
+		(center -21.65 2)
+		(end -21.35 2)
+		(stroke
+			(width 0.6)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "e0fc8653-8b4d-4453-9a19-23f838bfd590")
+	)
+	(fp_circle
+		(center 21.65 2)
+		(end 21.95 2)
+		(stroke
+			(width 0.6)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "9062e4fd-4a3e-45ef-b132-e7cda215377c")
+	)
+	(fp_circle
+		(center -21.65 -2)
+		(end -20.992354 -2)
+		(stroke
+			(width 1.315293)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "87a19668-949a-4692-ba0d-8ebe11445ec8")
+	)
+	(fp_circle
+		(center -21.65 2)
+		(end -20.992354 2)
+		(stroke
+			(width 1.315293)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "7d7f5258-d863-411a-8fd2-a97fd42324cb")
+	)
+	(fp_circle
+		(center 21.65 2)
+		(end 22.307646 2)
+		(stroke
+			(width 1.315293)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "eef0f09c-318b-4393-860a-e4dcee30c380")
+	)
+	(fp_line
+		(start -22.5 -4.75)
+		(end -22.5 4.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a4f3850e-96e0-4efb-82bb-0a90c82aebc2")
+	)
+	(fp_line
+		(start -22.5 4.75)
+		(end 22.5 4.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "89134cae-73af-46a1-9b9a-2a2f8fa32538")
+	)
+	(fp_line
+		(start 22.5 -4.75)
+		(end -22.5 -4.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "67c75673-d1b7-4c78-9098-1dd6e5c730e1")
+	)
+	(fp_line
+		(start 22.5 4.75)
+		(end 22.5 -4.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f3df8a7e-21a9-4b02-8e5f-6a36e55d1e70")
+	)
+	(fp_circle
+		(center -20.5 0)
+		(end -19.8 0)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f64011e8-57f5-4597-8336-d1d50effcd5d")
+	)
+	(fp_circle
+		(center 20.5 0)
+		(end 21.2 0)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "497100f0-1537-4e20-87d1-7e5083d03296")
+	)
+	(fp_poly
+		(pts
+			(xy -22 -1.5) (xy -21.5 -1.5) (xy -21.5 -2.5) (xy -22 -2.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "6e94747d-b489-436d-9f80-bbc399ee4ad0")
+	)
+	(fp_poly
+		(pts
+			(xy -22 2.5) (xy -21.5 2.5) (xy -21.5 1.5) (xy -22 1.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "639280b2-3d6a-4de0-b329-8505ed10b84c")
+	)
+	(fp_poly
+		(pts
+			(xy 21.5 2.5) (xy 22 2.5) (xy 22 1.5) (xy 21.5 1.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "73c19836-48cb-4716-b9e8-6a7d6221481b")
+	)
+	(pad "BOTTOM" thru_hole circle
+		(at 21.65 2)
+		(size 2.5 2.5)
+		(drill 1.2)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "3e6f5db4-0257-41a2-86d5-d2642257a411")
+	)
+	(pad "TOP" thru_hole circle
+		(at -21.65 2)
+		(size 2.5 2.5)
+		(drill 1.2)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "2302527f-fc60-4a9a-a6d3-4fcd3eb382f4")
+	)
+	(pad "WIPER" thru_hole circle
+		(at -21.65 -2)
+		(size 2.5 2.5)
+		(drill 1.2)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "39db567f-b5ef-4467-b195-e2e922fdef0a")
+	)
+	(embedded_fonts no)
+)

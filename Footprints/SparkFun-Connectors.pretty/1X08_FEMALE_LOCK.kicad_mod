@@ -1,0 +1,273 @@
+(footprint "1X08_FEMALE_LOCK"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Plated Through Hole -8 Pin Locking Female Headers Holes are offset 0.005\" to hold pins in place during soldering.\n\nSpecifications:\n\n• Pin count:8\n• Pin pitch:0.1\"\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• CONN_08")
+	(property "Reference" "REF**"
+		(at -1.27 -1.397 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0b7863d1-3940-436e-808f-a7b1cef25b57")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "1X08_FEMALE_LOCK"
+		(at -1.27 2.032 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "85bb2ecb-64a2-48dd-9431-5257ea9e91cc")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2ec5ad18-6f78-4cb3-9d3f-7fec38683ff5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b03d1c4a-ff06-4293-8cb1-9575ca629d84")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.27 -1.27)
+		(end -1.27 1.27)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8425e147-94d9-48b4-885f-db07d4d910e0")
+	)
+	(fp_line
+		(start -1.27 -1.27)
+		(end 19.05 -1.27)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "922143d1-4a38-4d77-87e1-936932ac92b6")
+	)
+	(fp_line
+		(start 19.05 -1.27)
+		(end 19.05 1.27)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "55b8386a-0371-4ffb-8961-685acd584211")
+	)
+	(fp_line
+		(start 19.05 1.27)
+		(end -1.27 1.27)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bd7fd718-1024-42ed-a433-a8b56fa69471")
+	)
+	(fp_poly
+		(pts
+			(xy -0.3175 0.1905) (xy 0.3175 0.1905) (xy 0.3175 -0.1905) (xy -0.3175 -0.1905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "54606db1-5758-4f9e-b063-6a0db99fc1d9")
+	)
+	(fp_poly
+		(pts
+			(xy 2.2225 0.1905) (xy 2.8575 0.1905) (xy 2.8575 -0.1905) (xy 2.2225 -0.1905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "7b64b197-1c22-4c6a-9587-8ee081e5d623")
+	)
+	(fp_poly
+		(pts
+			(xy 4.7625 0.1905) (xy 5.3975 0.1905) (xy 5.3975 -0.1905) (xy 4.7625 -0.1905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "e097411f-a49b-4b4e-99ae-2b7f5a0af45b")
+	)
+	(fp_poly
+		(pts
+			(xy 7.3025 0.1905) (xy 7.9375 0.1905) (xy 7.9375 -0.1905) (xy 7.3025 -0.1905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "bccc8357-21d4-4325-a47a-b6fe45174636")
+	)
+	(fp_poly
+		(pts
+			(xy 9.8425 0.1905) (xy 10.4775 0.1905) (xy 10.4775 -0.1905) (xy 9.8425 -0.1905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "c9ddacd3-d155-4ed0-8ad0-445bdb71ddd3")
+	)
+	(fp_poly
+		(pts
+			(xy 12.3825 0.1905) (xy 13.0175 0.1905) (xy 13.0175 -0.1905) (xy 12.3825 -0.1905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "dbd7e183-4321-47a6-8fa8-04068a318c76")
+	)
+	(fp_poly
+		(pts
+			(xy 14.9225 0.1905) (xy 15.5575 0.1905) (xy 15.5575 -0.1905) (xy 14.9225 -0.1905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "b7e27c93-486f-49f1-97b1-8bb0aea7dba3")
+	)
+	(fp_poly
+		(pts
+			(xy 17.4625 0.1905) (xy 18.0975 0.1905) (xy 18.0975 -0.1905) (xy 17.4625 -0.1905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "e8c307db-98fb-4bc9-ab23-3df19eabbb34")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -0.2286 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "411eb0af-bdad-4e96-a5a8-55f6fee5cead")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0.2286 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "19dc3484-307b-4b84-8308-f5bdb5571603")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 -0.2286 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "52e65a91-4c89-4189-8c42-1a0e5d67a94d")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0.2286 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "9e204c3e-5639-4dd8-9b63-532be1d4e5cc")
+	)
+	(pad "5" thru_hole circle
+		(at 10.16 -0.2286 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "bb303fda-590d-41bb-9a86-e827e1a09efd")
+	)
+	(pad "6" thru_hole circle
+		(at 12.7 0.2286 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "fac1d1b8-0b50-4876-9df6-dfd5aa33bc77")
+	)
+	(pad "7" thru_hole circle
+		(at 15.24 -0.2286 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "ca6add43-812a-46d8-bd2d-a09876f90b5e")
+	)
+	(pad "8" thru_hole circle
+		(at 17.78 0.2286 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "ab18b035-dfee-4cd8-bfa1-0a494ffcd097")
+	)
+	(embedded_fonts no)
+)

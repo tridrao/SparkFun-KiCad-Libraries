@@ -1,0 +1,188 @@
+(footprint "BC9VPC_KIT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "9V Battery Holder (Open) - PTH KIT Mask on one side for Kit soldering\n\nSpecifications:\n\n• Pin count:2\n• Area: 2.15\"x1.20\"\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• BC9VPC")
+	(property "Reference" "REF**"
+		(at 25.4 -16.637 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "976e326c-99e5-4d19-b85b-c785966b2348")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "BC9VPC_KIT"
+		(at 25.4 -13.208 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "109c0a2e-309e-4372-a09c-3e837cbd88ab")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b4d0ec9c-41c1-4b28-885f-8966aaa5ecd4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a8216ba2-0162-4cee-b363-157b4120c64c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 51.562 -19.812) (xy 54.61 -19.812) (xy 54.61 -22.86) (xy 51.562 -22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "adb5bf06-ea57-4b65-bf04-8e1ad4cac03f")
+	)
+	(fp_poly
+		(pts
+			(xy 51.562 -6.858) (xy 54.61 -6.858) (xy 54.61 -9.906) (xy 51.562 -9.906)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "9ac0287b-c807-4e70-921c-9e92aa39c2ed")
+	)
+	(fp_line
+		(start 0 -29.972)
+		(end 54.864 -29.972)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2d77b320-b6aa-4215-a3e8-067f8ecbd51c")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0 -29.972)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f86a8d77-cdcd-4f68-8b94-4708a3a0ec06")
+	)
+	(fp_line
+		(start 54.864 -29.972)
+		(end 54.864 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ff22f6c0-7a0a-4e75-970a-48e5433e9e36")
+	)
+	(fp_line
+		(start 54.864 0)
+		(end 0 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4f9c44b3-792d-4f70-99e6-0d593e1558b8")
+	)
+	(fp_text user "V+"
+		(at 49.276 -20.828 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "280b590c-a1d4-440f-b43b-dd06ec649966")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "V-"
+		(at 49.276 -7.874 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0eca3ec6-d1c8-46bb-aa05-cc2e7aa70864")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 13.716 -26.162)
+		(size 2.286 2.286)
+		(drill 2.286)
+		(layers "*.Cu" "*.Mask")
+		(uuid "cd1bf0be-d78f-4063-a055-2489a276d4aa")
+	)
+	(pad "" np_thru_hole circle
+		(at 27.178 -3.81)
+		(size 2.286 2.286)
+		(drill 2.286)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d5e4c5d9-26de-4406-9d85-aec048041c8f")
+	)
+	(pad "" np_thru_hole circle
+		(at 40.64 -26.162)
+		(size 2.286 2.286)
+		(drill 2.286)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a423b1ea-9eb0-4b7d-bd04-da5749128a8f")
+	)
+	(pad "V+" thru_hole rect
+		(at 53.086 -21.336)
+		(size 3.048 3.048)
+		(drill 2.032)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "fecbc854-8575-419c-bdc2-38062e46c708")
+	)
+	(pad "V-" thru_hole rect
+		(at 53.086 -8.382)
+		(size 3.048 3.048)
+		(drill 2.032)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "49fa2d10-c4d4-4337-b9a9-76504887cb56")
+	)
+	(embedded_fonts no)
+)

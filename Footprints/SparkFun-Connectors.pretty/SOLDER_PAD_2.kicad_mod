@@ -1,0 +1,71 @@
+(footprint "SOLDER_PAD_2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "LuMini Ring Solder Pads\n\nSpecifications:\n\n• Pin count: 2\n• Pin pitch: .8 in\n• Area: .4 x 1 in.")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "10288e77-0f83-4544-9e00-f9463f2105b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4f0ee515-5961-4489-bf1e-54dd5269033d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d9e43e1-2d6d-4227-aef3-01360ddc9370")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3b2bb65e-2aeb-4d7c-97cb-9b155f6e958f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "P$1" smd roundrect
+		(at -1.016 0)
+		(size 1.016 2.54)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.5)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "406fbc03-e280-4247-adbc-1f611b1f3476")
+	)
+	(pad "P$2" smd roundrect
+		(at 1.016 0)
+		(size 1.016 2.54)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.5)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "44f5705c-e457-45dd-adb1-18f2cac9e627")
+	)
+	(embedded_fonts no)
+)

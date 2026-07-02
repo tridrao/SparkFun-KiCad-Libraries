@@ -1,0 +1,208 @@
+(footprint "ANT-2.4GHZ-6.5X2.2MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2.45GHz Chip Antenna - 6.5 x 2.2 x 1.0 mm\n\n6.5 x 2.2 x 1.0 mm package\n\nPackage used for Linx ANT-2.45-CHIP-x antenna\n\nhttps://www.sparkfun.com/datasheets/Components/chip-antenna-2.4ghz.pdf Example Datasheet")
+	(property "Reference" "REF**"
+		(at 0 -1.397 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b5af8f76-b16c-4429-9afd-21d9ee450915")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "ANT-2.4GHZ-6.5X2.2MM"
+		(at 0 1.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "dde553d6-ea6a-41d7-9106-9c2a94fd2aac")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "70b2b296-ff7f-49bb-aea3-2488e569f7b2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9a3d684c-ef90-4d61-bd09-ff152a73a472")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.513 -1.243)
+		(end 2.513 -1.243)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d20c27bc-10a3-4a95-8e8d-77f368aa470c")
+	)
+	(fp_line
+		(start -2.513 1.243)
+		(end 2.513 1.243)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c770300a-59ad-49e6-8770-41bc6670e358")
+	)
+	(fp_line
+		(start 1.27 0)
+		(end 2.159 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "db91bf60-24e9-45ea-9a58-cfd2377a9b61")
+	)
+	(fp_line
+		(start 1.77 -1.7)
+		(end 2.259 -1.7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "164119cf-1b87-426b-bb7e-290f7f889f92")
+	)
+	(fp_line
+		(start 2.159 0)
+		(end 1.778 -0.381)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "83a067ea-02d9-4764-99fb-c2008a091c18")
+	)
+	(fp_line
+		(start 2.159 0)
+		(end 1.778 0.381)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1cfe9504-847d-4a89-8d71-83332915c62e")
+	)
+	(fp_line
+		(start 2.259 -1.7)
+		(end 2.078 -1.881)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d8404cf1-fced-43d0-9e67-90a8e6f06315")
+	)
+	(fp_line
+		(start 2.259 -1.7)
+		(end 2.078 -1.519)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2cc83d71-b7ef-4a4a-8404-4952f2c052b1")
+	)
+	(fp_line
+		(start -3.25 -1.1)
+		(end 3.25 -1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "79572562-fba6-4ed0-9576-4ee4b15b63bc")
+	)
+	(fp_line
+		(start -3.25 1.1)
+		(end -3.25 -1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f5eca483-a3b4-4606-815a-f7502623a9b2")
+	)
+	(fp_line
+		(start 3.25 -1.1)
+		(end 3.25 1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "87717812-3a2d-48e2-a057-9c243b47968d")
+	)
+	(fp_line
+		(start 3.25 1.1)
+		(end -3.25 1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fab6406b-6fac-462d-bb50-72f30fd58300")
+	)
+	(fp_text user "AF"
+		(at 0.508 -0.127 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b2b2568c-f5fa-44e6-bb0d-86a1c426cd38")
+		(effects
+			(font
+				(size 0.747776 0.747776)
+				(thickness 0.065024)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "FEED" smd rect
+		(at -3.302 0 180)
+		(size 1.016 2.54)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "cf8f83e0-1a4e-44ca-b5d5-e6dfb56d19b2")
+	)
+	(pad "NC" smd rect
+		(at 3.302 0 180)
+		(size 1.016 2.54)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "5347be9e-7f33-410c-bb9f-970989d91b7a")
+	)
+	(embedded_fonts no)
+)

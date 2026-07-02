@@ -1,0 +1,80 @@
+(footprint "FKIT-SNAP_MALE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "4e61f2c1-ab8e-465b-a005-eb1646ac3b1d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "288c3501-2619-42e6-b67f-e11868c3bc02")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed9c3277-c963-450a-bfb4-b5704205889d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f217e28d-b881-4ed1-b6d4-32c6f49564d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd roundrect
+		(at -7.62 0)
+		(size 5.3848 5.3848)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.5)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "3b378ddc-795a-45e3-a2bd-d36eeaddc597")
+	)
+	(pad "2" smd roundrect
+		(at 0 0)
+		(size 5.3848 5.3848)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.5)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "543b4853-8669-4c83-8933-19fd78aae829")
+	)
+	(pad "3" smd roundrect
+		(at 7.62 0)
+		(size 5.3848 5.3848)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.5)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "4f2db58e-c137-4d45-b74c-87fb600ed01e")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,242 @@
+(footprint "D2PACK_A"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "D2PAK/A V-reg Package 3-pins w/ tab\n\n***Unproven***\n\nUsed on:\n\n• LD1085xx Adjustable 3A Regulator")
+	(property "Reference" "REF**"
+		(at -4.953 3.556 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5541b9f4-9d97-4c56-926e-00dd96734033")
+		(effects
+			(font
+				(size 0.397256 0.397256)
+				(thickness 0.034544)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "D2PACK_A"
+		(at -4.953 4.318 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "391d0201-3197-4029-8175-c898cf70d804")
+		(effects
+			(font
+				(size 0.397256 0.397256)
+				(thickness 0.034544)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2104a851-2891-431c-bd83-d6f9611c3c8b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44fea2e8-e735-4243-8cee-f5eeada9aca6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.2 4.575)
+		(end -5.2 3.175)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5dc14e69-452a-4621-b009-d646a8c45921")
+	)
+	(fp_line
+		(start 5.2 4.575)
+		(end -5.2 4.575)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "406b8abf-7c5b-43cb-be76-82df501a32ec")
+	)
+	(fp_line
+		(start 5.2 4.575)
+		(end 5.2 3.175)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cea14765-a332-42f9-b608-2dd6f1507054")
+	)
+	(fp_poly
+		(pts
+			(xy -3.065 6.375) (xy -2.015 6.375) (xy -2.015 4.475) (xy -3.065 4.475)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "77a6e268-3915-484a-ad52-c940cf7b1355")
+	)
+	(fp_poly
+		(pts
+			(xy -0.525 6.375) (xy 0.525 6.375) (xy 0.525 4.475) (xy -0.525 4.475)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "81fe6331-0442-4168-b28a-df199b7a431c")
+	)
+	(fp_poly
+		(pts
+			(xy 2.015 6.375) (xy 3.065 6.375) (xy 3.065 4.475) (xy 2.015 4.475)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "e4ee5069-498e-4222-b66f-dd7775da202a")
+	)
+	(fp_line
+		(start -5.2 4.575)
+		(end -5.2 -4.575)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "91cb42b7-7964-4363-9023-8b71cd4a7d65")
+	)
+	(fp_line
+		(start 5.2 -4.575)
+		(end 5.2 4.575)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7037be77-0b89-4607-8a61-deef73a5ac0a")
+	)
+	(fp_poly
+		(pts
+			(xy -3.065 9.775) (xy -2.015 9.775) (xy -2.015 6.575) (xy -3.065 6.575)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "1c361340-6aca-4679-b56b-21ed1c92144e")
+	)
+	(fp_poly
+		(pts
+			(xy -0.525 9.775) (xy 0.525 9.775) (xy 0.525 6.575) (xy -0.525 6.575)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "d3196a83-a590-4b12-af61-21f8827c9790")
+	)
+	(fp_poly
+		(pts
+			(xy 2.015 9.775) (xy 3.065 9.775) (xy 3.065 6.575) (xy 2.015 6.575)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "0ce443a1-3312-4ac7-a545-4f110f9ece9a")
+	)
+	(fp_poly
+		(pts
+			(xy 5.3016 -5.786958) (xy 5.3016 -4.4984) (xy -5.3016 -4.4984) (xy -5.3016 -5.786958) (xy -2.80789 -6.1766)
+			(xy 2.80789 -6.1766)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "f8c2f2c5-c8ed-4a30-8114-661f7aaf3d89")
+	)
+	(fp_poly
+		(pts
+			(xy 2.8635 -3.4635) (xy 3.6635 -3.4635) (xy 3.6635 -0.0635) (xy 4.3135 -0.0635) (xy 4.3135 1.9885)
+			(xy -4.3135 1.9885) (xy -4.3135 -0.0635) (xy -3.6635 -0.0635) (xy -3.6635 -3.4635) (xy -2.8635 -3.4635)
+			(xy -2.8635 -6.1385) (xy 2.8635 -6.1385)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "d11a129c-3879-4173-bcd8-ef5a5aeb24aa")
+	)
+	(pad "1" smd rect
+		(at -2.54 8.275)
+		(size 1.6 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "d84c774c-cfb9-48b3-9fad-ca9d4f7c2f81")
+	)
+	(pad "2" smd rect
+		(at 0 8.275)
+		(size 1.6 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "63aba6cc-b230-4c95-881e-1fe4f6bdf3ff")
+	)
+	(pad "3" smd rect
+		(at 2.54 8.275)
+		(size 1.6 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "b8e68543-8383-4557-9a98-b824d1e56687")
+	)
+	(pad "TAB" smd rect
+		(at 0 -2)
+		(size 12.2 9.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "fab367f5-34f0-494f-878e-b4f73f5dbe5a")
+	)
+	(embedded_fonts no)
+)

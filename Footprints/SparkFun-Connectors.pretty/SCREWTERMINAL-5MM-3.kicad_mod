@@ -1,0 +1,228 @@
+(footprint "SCREWTERMINAL-5MM-3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Screw Terminal  5mm Pitch -3 Pin PTH\n\nSpecifications:\n\n• Pin count: 3\n• Pin pitch: 5mm/197mil\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• CONN_03")
+	(property "Reference" "REF**"
+		(at 3.683 -2.794 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2b25043f-d609-4ed7-8c4b-af9400e059da")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "SCREWTERMINAL-5MM-3"
+		(at 3.429 -1.905 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1b8ea2c5-77ff-49da-a718-644c9169051a")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3066ef8f-c2c8-44d6-beba-ae059b81c248")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fcc7bc6c-7033-498e-bce4-beb3ecdcea09")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.1 -4.2)
+		(end 13.1 -4.2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cdaf8dd8-61aa-4303-be28-050225d4c73f")
+	)
+	(fp_line
+		(start -3.1 2.3)
+		(end -3.1 -4.2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fe9b3922-62d3-43aa-a711-def53ce6d983")
+	)
+	(fp_line
+		(start -3.1 3.3)
+		(end -3.1 2.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "97adcd6c-09e4-4360-abfe-d5e7dd1702c2")
+	)
+	(fp_line
+		(start 13.1 -4.2)
+		(end 13.1 2.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2e8f9e1-9625-4e2f-bdf0-7bed542301f1")
+	)
+	(fp_line
+		(start 13.1 2.3)
+		(end -3.1 2.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6087f28e-6040-4655-941c-b85dc4c56b66")
+	)
+	(fp_line
+		(start 13.1 2.3)
+		(end 13.1 3.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2272dd70-cf85-4d0f-ba61-2e6d4d816387")
+	)
+	(fp_line
+		(start 13.1 3.3)
+		(end -3.1 3.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61f4ec77-b0bf-4be1-a31f-01bb2761a7c1")
+	)
+	(fp_line
+		(start -3.7 1.35)
+		(end -3.7 2.35)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "22ba5240-8aca-4359-80fb-9e52072cfc10")
+	)
+	(fp_line
+		(start -3.7 2.35)
+		(end -3.1 2.35)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "338b9dfd-81de-4e48-9225-83f2e02d9fa6")
+	)
+	(fp_line
+		(start -3.1 1.35)
+		(end -3.7 1.35)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e8e8139d-dc63-41a1-ae22-1c0cbf411bb1")
+	)
+	(fp_line
+		(start 13.1 -4)
+		(end 13.7 -4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "05ebb903-bd04-425f-b30b-a78b87e47527")
+	)
+	(fp_line
+		(start 13.7 -4)
+		(end 13.7 -3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5459b373-c729-475f-8b68-8912183c57a7")
+	)
+	(fp_line
+		(start 13.7 -3)
+		(end 13.1 -3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c743960-dda0-4d6b-a232-6aca36db7c31")
+	)
+	(fp_circle
+		(center 2.5 -3.7)
+		(end 2.7828 -3.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "15f4417e-a897-4654-aad0-e1c6b7aa98e5")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.413 2.413)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "b2bafc02-9eb8-4ecb-b667-92362589833d")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0)
+		(size 2.413 2.413)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "234d2795-3a58-4e3f-8d5f-747f6cdf444b")
+	)
+	(pad "3" thru_hole circle
+		(at 10 0)
+		(size 2.413 2.413)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "5c3fc09d-9722-4314-93e0-af86a69beabe")
+	)
+	(embedded_fonts no)
+)

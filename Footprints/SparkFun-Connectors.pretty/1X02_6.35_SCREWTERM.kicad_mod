@@ -1,0 +1,141 @@
+(footprint "1X02_6.35_SCREWTERM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2 Pin Screw Terminal - 6.35 mm 300VAC-30A Screw Terminal\n\nSpecifications:\n\n• Pin count:2\n• Pin pitch: 6.35 mm\n\nExample device(s):\n\n• CONN_02")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "db35370d-b854-445c-bbb7-bb75bd0a515a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "bfca78d5-37ae-419d-8f69-f2a838d32b40")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8457db25-2a73-4427-9556-3961ef91006f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6607713f-de03-4d79-bb7f-2d63bd671d9c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.65 -5.362)
+		(end 6.65 -5.362)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb9f01dd-dcae-48ed-bf5f-1c8465729eb3")
+	)
+	(fp_line
+		(start -6.65 7.303)
+		(end -6.65 -5.362)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8bf54df3-8898-4ea1-9357-2c06da065de0")
+	)
+	(fp_line
+		(start -6.65 7.303)
+		(end 6.65 7.303)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "304ca3e3-841c-4375-bc32-cd898adc8749")
+	)
+	(fp_line
+		(start -6.65 7.9)
+		(end -6.65 7.303)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "044d2b7c-82a7-4f79-8c60-df1e04b615bd")
+	)
+	(fp_line
+		(start 6.65 -5.362)
+		(end 6.65 7.303)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c333eef-3955-4f49-b05d-504d4679fed6")
+	)
+	(fp_line
+		(start 6.65 7.303)
+		(end 6.65 7.9)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bfe96bcf-0cc7-444c-9b10-4cfdde3320ec")
+	)
+	(fp_line
+		(start 6.65 7.9)
+		(end -6.65 7.9)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c12b638c-6ff4-46f8-8cfb-2741ec8433fa")
+	)
+	(pad "P1" thru_hole circle
+		(at -3.175 0)
+		(size 2.8 2.8)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "3ee3a0e1-f9fa-412e-a794-b8bac960a27e")
+	)
+	(pad "P2" thru_hole circle
+		(at 3.175 0)
+		(size 2.8 2.8)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "834710c2-5944-4630-b9bb-e5ddb4884106")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,144 @@
+(footprint "1X02_POKEHOME"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2 pin poke-home connector  part number 2062-2P from STA")
+	(property "Reference" "REF**"
+		(at 0.635 0.635 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "74a4786b-5cef-40de-b77c-e65be128a1da")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+		)
+	)
+	(property "Value" "1X02_POKEHOME"
+		(at 0.635 -0.635 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ed7887c9-2dbb-4459-b2d4-ef615ed4c34b")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "963acf19-e501-4a5c-8f9d-9d3a3f7f3eb4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ea62e58c-45b8-4bde-a517-874b1eddfd04")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7 -4)
+		(end 4.7 -4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "57447e6e-ac65-4064-b334-9aab100260b3")
+	)
+	(fp_line
+		(start -7 4)
+		(end -7 -4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "94caf5e5-1697-4e8d-8eae-976c059d1262")
+	)
+	(fp_line
+		(start 4.7 -4)
+		(end 4.7 4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3d443958-24cd-4e8c-9527-8460408c58b1")
+	)
+	(fp_line
+		(start 4.7 4)
+		(end -7 4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "76873bb0-f10b-4f59-a3cd-8d59e9e78dbf")
+	)
+	(fp_text user "BOARD EDGE"
+		(at -7.239 1.397 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2b64bd09-216c-4d03-95ef-1082df6a13b2")
+		(effects
+			(font
+				(size 0.280416 0.280416)
+				(thickness 0.024384)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "P1" smd rect
+		(at 5.25 -2)
+		(size 3.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "e1351713-4a8e-4b90-a2c1-84d944c36d8b")
+	)
+	(pad "P2" smd rect
+		(at 5.25 2)
+		(size 3.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "73ee5b9c-f54c-4a90-816f-5f0717764921")
+	)
+	(pad "P3" smd rect
+		(at -4 -2)
+		(size 6 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "afb271b2-3106-4ec5-b2d8-34bd97f6e84e")
+	)
+	(pad "P4" smd rect
+		(at -4 2)
+		(size 6 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "0d4c5810-0182-44ad-9e8e-d13806b231d7")
+	)
+	(embedded_fonts no)
+)

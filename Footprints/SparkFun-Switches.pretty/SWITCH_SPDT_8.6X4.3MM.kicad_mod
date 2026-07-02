@@ -1,0 +1,201 @@
+(footprint "SWITCH_SPDT_8.6X4.3MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SPDT PTH Slide Switch\n\nSingle-pole, double-throw (SPDT) switch.\n\nhttps://dznh3ojzb2azq.cloudfront.net/products/Slide/OS/documents/datasheet.pdf Dimensional Drawing")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "9b42ead7-c21a-4935-adac-8278c44e75a4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a1527e02-14e4-42ee-b5f4-e188620555a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69671ce8-3b93-47f9-83b5-0fedb5c7e61a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "52117484-a2d2-47bd-9f37-8c5d093b177f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.3 -2.15)
+		(end 4.3 -2.15)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b451d29-9e74-4455-898d-9ad1f5aac093")
+	)
+	(fp_line
+		(start -4.3 2.15)
+		(end -4.3 -2.15)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "60054280-a4ef-4731-aa53-cdfa3e820597")
+	)
+	(fp_line
+		(start 4.3 -2.15)
+		(end 4.3 2.15)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3e537955-789c-45b9-870f-78d808236f3e")
+	)
+	(fp_line
+		(start 4.3 2.15)
+		(end -4.3 2.15)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc13888b-8ec6-48a3-95a0-028747b0cc60")
+	)
+	(fp_poly
+		(pts
+			(xy -4.3 0.6) (xy -3.9 0.6) (xy -3.9 -0.6) (xy -4.3 -0.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "6c017ba3-f7bd-440b-9e9e-c38c393a813e")
+	)
+	(fp_poly
+		(pts
+			(xy -2.25 0.15) (xy -1.75 0.15) (xy -1.75 -0.15) (xy -2.25 -0.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "c2b97540-34bf-46d8-9994-fdbd2110a76b")
+	)
+	(fp_poly
+		(pts
+			(xy -0.25 0.15) (xy 0.25 0.15) (xy 0.25 -0.15) (xy -0.25 -0.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "9d7422d2-252b-4bb6-b1b9-3972f7d30814")
+	)
+	(fp_poly
+		(pts
+			(xy 1.75 0.15) (xy 2.25 0.15) (xy 2.25 -0.15) (xy 1.75 -0.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "7f74cb68-b13e-4500-a381-54fed53b4166")
+	)
+	(fp_poly
+		(pts
+			(xy 3.9 0.6) (xy 4.3 0.6) (xy 4.3 -0.6) (xy 3.9 -0.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "ecf40017-2492-46d7-b03f-e9758b9d82c2")
+	)
+	(pad "1" thru_hole circle
+		(at -2 0)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "b5b4fa47-f2f2-4673-bde9-3148340e331d")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "e40d91c3-6152-4195-a67d-57ce8c3668e9")
+	)
+	(pad "3" thru_hole circle
+		(at 2 0)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "5ef62e16-5c37-4b51-b89f-bb2ee9e3c654")
+	)
+	(pad "4" thru_hole circle
+		(at -4.1 0)
+		(size 2.25 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "fbf81994-72b8-4eb4-b698-2d44adf43d27")
+	)
+	(pad "5" thru_hole circle
+		(at 4.1 0)
+		(size 2.25 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "f8552705-8f5b-4dff-b667-beb327cd4789")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,118 @@
+(footprint "JE2835"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "f1ed8ddb-c5ec-46f7-af08-4c1e219397ca")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "11b39880-1d81-4d58-a386-6a912f4df450")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6bcc0c1a-2e54-4719-955c-ddd72e9a691e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "30a566f4-f49f-4345-98b9-9144829b60bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.032 -1.397)
+		(end -2.032 1.397)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9d4a3822-de57-411c-aea0-80e77cfb382d")
+	)
+	(fp_line
+		(start -2.032 1.397)
+		(end 1.524 1.397)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e1d70767-b661-4062-b165-2e5fff192f7b")
+	)
+	(fp_line
+		(start -1.524 1.397)
+		(end -2.032 0.889)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "66ba306e-abc0-4f09-99a2-3719bba36d87")
+	)
+	(fp_line
+		(start 1.524 -1.397)
+		(end -2.032 -1.397)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "391d79b6-97ae-4bb2-809d-cf694956dc62")
+	)
+	(fp_line
+		(start 1.524 1.397)
+		(end 1.524 -1.397)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "010cc49e-c2de-49be-be89-cb178c0940d8")
+	)
+	(pad "P$1" smd rect
+		(at -1.27 0 270)
+		(size 1.8 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "e939169c-6818-4f8f-86ab-8e042a114452")
+	)
+	(pad "P$2" smd rect
+		(at 1.15 0 270)
+		(size 1.8 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "c59c45f9-3242-4278-9120-b18f64b2ba21")
+	)
+	(embedded_fonts no)
+)

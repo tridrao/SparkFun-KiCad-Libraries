@@ -1,0 +1,220 @@
+(footprint "RESONATOR-SMD-7.4X3.4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "7.4x3.4mm 3-Pin SMD Resonator\n\nhttp://global.kyocera.com/prdct/electro/pdf/add_pdf/pbr_all_e.pdf Example datasheet (PBRC-H)")
+	(property "Reference" "REF**"
+		(at 0 -2.286 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2444c15c-de12-4710-aefb-193cbfa4b3eb")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "RESONATOR-SMD-7.4X3.4"
+		(at 0 2.24 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a7fd2076-2bbd-4e46-98d6-c801e0809ff9")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96876aa1-5529-406f-a7a7-8913f1e5ba90")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b256771-b269-49ed-bdd3-a937985a24e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.8 -2.2445)
+		(end -3.8 2.2445)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11af4f41-bdd7-4580-a6d0-1ddc2901e60f")
+	)
+	(fp_line
+		(start -3.8 2.2445)
+		(end -3.3 2.2445)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b5f74bbc-9ade-4708-8c4f-b1f7c8721271")
+	)
+	(fp_line
+		(start -3.3 -2.2445)
+		(end -3.8 -2.2445)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e01732a9-4f23-43c8-966e-b8268bcb4807")
+	)
+	(fp_line
+		(start 3.3 2.2445)
+		(end 3.8 2.2445)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6313d775-8274-4764-b183-e8bc06c692ea")
+	)
+	(fp_line
+		(start 3.8 -2.2445)
+		(end 3.3 -2.2445)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "97f93ea6-f186-4ca3-a2f1-c47b354c1b4d")
+	)
+	(fp_line
+		(start 3.8 2.2445)
+		(end 3.8 -2.2445)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "13cfd253-5dbb-4274-b7ec-f53226db2a2f")
+	)
+	(fp_line
+		(start -3.7 -1.7)
+		(end -3.7 1.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8fb406d3-7646-4340-b23e-34066b3bea50")
+	)
+	(fp_line
+		(start -3.7 1.7)
+		(end 3.7 1.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3c3b1354-88d3-489f-9fbf-8e0d9f3ff539")
+	)
+	(fp_line
+		(start 3.7 -1.7)
+		(end -3.7 -1.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dcd12e53-8e95-4329-bbd9-3880d38f2665")
+	)
+	(fp_line
+		(start 3.7 1.7)
+		(end 3.7 -1.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2d1f74ad-3e17-474c-94dc-5f48e1670f53")
+	)
+	(fp_poly
+		(pts
+			(xy -1.8365 1.6635) (xy -3.1635 1.6635) (xy -3.1635 -1.6635) (xy -1.8365 -1.6635)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "064c2970-497b-456b-8dfd-721667e4c215")
+	)
+	(fp_poly
+		(pts
+			(xy 0.6635 1.6635) (xy -0.6635 1.6635) (xy -0.6635 -1.6635) (xy 0.6635 -1.6635)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "8b9cf9a8-1ecd-454e-b644-f4dc8e0dd594")
+	)
+	(fp_poly
+		(pts
+			(xy 3.1635 1.6635) (xy 1.8365 1.6635) (xy 1.8365 -1.6635) (xy 3.1635 -1.6635)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "2cd82c91-f48b-4846-8cc9-ce50fc48c1f1")
+	)
+	(pad "1" smd rect
+		(at -2.5 0 180)
+		(size 1.7 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "83296d8e-89d6-4220-b819-6ee49b900938")
+	)
+	(pad "2" smd rect
+		(at 0 0 180)
+		(size 1.5 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "9653f176-b0b5-41e3-878d-e883415d634f")
+	)
+	(pad "3" smd rect
+		(at 2.5 0 180)
+		(size 1.7 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "98883010-4d13-49d0-80f1-1e24e8f082b4")
+	)
+	(embedded_fonts no)
+)

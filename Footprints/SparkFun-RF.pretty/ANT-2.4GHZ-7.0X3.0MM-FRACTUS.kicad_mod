@@ -1,0 +1,203 @@
+(footprint "ANT-2.4GHZ-7.0X3.0MM-FRACTUS"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2.4GHz Chip Antenna - 9.5 x 2.0 x 1.2 mm\n\nhttps://www.sparkfun.com/datasheets/Wireless/General/SPK-AT9520-B2R4HAA.pdf Example Datasheet")
+	(property "Reference" "REF**"
+		(at -1.243 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1769a1a7-b758-471a-b74a-193b8056e5af")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "ANT-2.4GHZ-7.0X3.0MM-FRACTUS"
+		(at 1.243 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3e51f683-ad94-4d75-9c15-a9a95a06fe57")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f9970f6a-fb24-4bfe-915d-56ccaae65a17")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0be9fd79-5a13-4521-93c2-818c48f666a1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.7 -1.7)
+		(end -1.4 -1.7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11528e41-0f05-4354-9aca-314a35f218f6")
+	)
+	(fp_line
+		(start -3.7 1.7)
+		(end -3.7 -1.7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e09501c-c50c-435b-a2ac-03da5e0887c8")
+	)
+	(fp_line
+		(start -1.4 1.7)
+		(end -3.7 1.7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2e5a2c0a-0dd9-4913-9897-557577aee277")
+	)
+	(fp_line
+		(start 3.7 -1.7)
+		(end -0.3 -1.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1d59a82-37b1-4434-be1a-61a6d246b90c")
+	)
+	(fp_line
+		(start 3.7 -1.7)
+		(end 3.7 1.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "154d5b22-016b-43e7-8ef3-ea2a49bacff2")
+	)
+	(fp_line
+		(start 3.7 1.7)
+		(end -0.3 1.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "86256804-8b54-4980-8b33-44206093c7be")
+	)
+	(fp_line
+		(start -3.5 -1.5)
+		(end 3.5 -1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6f80eee7-5221-4ec9-90eb-2490a3c4e178")
+	)
+	(fp_line
+		(start -3.5 1.5)
+		(end -3.5 -1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "026ba91f-5885-4018-b200-fd259cf958dc")
+	)
+	(fp_line
+		(start 3.5 -1.5)
+		(end 3.5 1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aa3a512c-c498-4732-b620-3c853993517b")
+	)
+	(fp_line
+		(start 3.5 1.5)
+		(end -3.5 1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0d1abe90-2e21-4cca-a36c-d93e0af95a8c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -3 -2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2a2d61f2-d7ad-48cf-bc89-900641f1c992")
+		(effects
+			(font
+				(size 0.92 0.92)
+				(thickness 0.08)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${VALUE}"
+		(at -3 3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4c60624c-53f3-4e83-99e2-f5fea7b1335f")
+		(effects
+			(font
+				(size 0.92 0.92)
+				(thickness 0.08)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "FEED" smd roundrect
+		(at -2.55 0)
+		(size 1.5 2.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.05)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "dfa39b9b-ffc2-49e9-9cad-c2b146cad3f7")
+	)
+	(pad "NC" smd roundrect
+		(at 2.55 0)
+		(size 1.5 2.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.05)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "7b40f9fe-4316-4a1e-87a8-feba09d5e46d")
+	)
+	(embedded_fonts no)
+)

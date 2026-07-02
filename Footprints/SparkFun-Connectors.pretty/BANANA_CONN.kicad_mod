@@ -1,0 +1,78 @@
+(footprint "BANANA_CONN"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Banana Plug PTH 0.2\" diameter pad, 0.1\" hole.\n\nSpecifications:\n\n• Pin count: 1\n\nExample device(s):\n\n• BANANA_CONN")
+	(property "Reference" "REF**"
+		(at -2.54 -3.302 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6d362ee6-a854-494f-87a0-de8e8cca0c4a")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "BANANA_CONN"
+		(at -2.54 3.937 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cdfbcdf6-6d93-4341-a236-1609993e52f3")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9ea1e86-d735-4339-a9d5-0811b0d0d990")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff78648f-6555-4d39-8de8-8ece4d611b64")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 2.8398 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e8436763-0293-4007-940f-5db3c01a4dbb")
+	)
+	(pad "P$1" thru_hole circle
+		(at 0 0)
+		(size 5.461 5.461)
+		(drill 3.81)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "a4d8b1d1-17a0-4348-81b8-c1c51d366b1b")
+	)
+	(embedded_fonts no)
+)

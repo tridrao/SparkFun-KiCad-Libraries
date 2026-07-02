@@ -1,0 +1,89 @@
+(footprint "1X01NS_KIT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Plated Through Hole - No Silk Outline Kit Version\n\nMask on only one side to make soldering in kits easier.\n\nSpecifications:\n\n• Pin count:1\n• Pin pitch:0.1\"\n\nExample device(s):\n\n• CONN_01")
+	(property "Reference" "REF**"
+		(at -1.27 -1.143 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0d224173-aa36-4277-bed1-ec8c4558755f")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "1X01NS_KIT"
+		(at -1.27 1.016 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f8798336-5c78-456c-aa29-7fb858b36dbf")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0956f047-42ff-42b8-9066-c6ebe9e97766")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e15dfadc-076e-404e-8db8-231873205b4d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 0.254 0)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "f522bb7b-cd25-4516-aab1-e4c48bc142db")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.4699 0)
+		(stroke
+			(width 0.9398)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "2a3c14fb-840f-4796-b3a7-363cc7351142")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "be3305c7-af9c-4022-9b69-de9521a0c42b")
+	)
+	(embedded_fonts no)
+)

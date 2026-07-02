@@ -1,0 +1,128 @@
+(footprint "PETAL-LONG-1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Petal-Long Sew tap with petal for wearable applications. Petal surronds sew tap and has concave edge for aesthetic design. Petal only on top layer.\n\nSpecifications:\n\n• Pin count: 1\n• Petal Size: 0.2in wide,0.2in height\n• Drill Hit: 0.11in\n\nExample device(s):\n\n• SEWTAP")
+	(property "Reference" "REF**"
+		(at -1.27 -2.794 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f524dd63-2cb0-4489-863e-0e6f77f18268")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "PETAL-LONG-1"
+		(at -1.27 2.794 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ffff24bf-7a18-4b5e-a52d-2a0721342a13")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8645f10-0ac8-452e-b18a-69a2c212f69b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "57fcf561-903b-43d0-9127-3562f2f94935")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 3.845293 -1.965943) (xy 3.436679 -1.639456) (xy 3.239464 -1.435487) (xy 3.06993 -1.208009) (xy 2.930836 -0.960723)
+			(xy 2.824474 -0.697703) (xy 2.752583 -0.423251) (xy 2.716339 -0.141853) (xy 2.716339 0.141853) (xy 2.752583 0.423251)
+			(xy 2.824474 0.697703) (xy 2.930836 0.960723) (xy 3.06993 1.208009) (xy 3.239464 1.435487) (xy 3.436679 1.639456)
+			(xy 3.845293 1.965943) (xy -0.397563 2.602371) (xy -1.031149 2.537976) (xy -1.34169 2.447831) (xy -1.636263 2.322127)
+			(xy -1.913539 2.161836) (xy -2.169474 1.969295) (xy -2.400337 1.74731) (xy -2.602763 1.499119) (xy -2.773801 1.228341)
+			(xy -2.910956 0.938921) (xy -3.012228 0.635081) (xy -3.076143 0.32125) (xy -3.102174 -0.003086) (xy -3.013222 -0.632159)
+			(xy -2.91098 -0.938933) (xy -2.773828 -1.228358) (xy -2.602793 -1.499143) (xy -2.400366 -1.747337)
+			(xy -2.1695 -1.969324) (xy -1.91356 -2.161866) (xy -1.63628 -2.322156) (xy -1.341701 -2.447856) (xy -1.034119 -2.537134)
+			(xy -0.718018 -2.588688) (xy -0.394489 -2.60191)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "88d78087-ee3b-4f26-8700-161795511e06")
+	)
+	(fp_poly
+		(pts
+			(xy 3.845293 -1.965943) (xy 3.436679 -1.639456) (xy 3.239464 -1.435487) (xy 3.06993 -1.208009) (xy 2.930836 -0.960723)
+			(xy 2.824474 -0.697703) (xy 2.752583 -0.423251) (xy 2.716339 -0.141853) (xy 2.716339 0.141853) (xy 2.752583 0.423251)
+			(xy 2.824474 0.697703) (xy 2.930836 0.960723) (xy 3.06993 1.208009) (xy 3.239464 1.435487) (xy 3.436679 1.639456)
+			(xy 3.845293 1.965943) (xy -0.397563 2.602371) (xy -1.031149 2.537976) (xy -1.34169 2.447831) (xy -1.636263 2.322127)
+			(xy -1.913539 2.161836) (xy -2.169474 1.969295) (xy -2.400337 1.74731) (xy -2.602763 1.499119) (xy -2.773801 1.228341)
+			(xy -2.910956 0.938921) (xy -3.012228 0.635081) (xy -3.076143 0.32125) (xy -3.102174 -0.003086) (xy -3.013222 -0.632159)
+			(xy -2.91098 -0.938933) (xy -2.773828 -1.228358) (xy -2.602793 -1.499143) (xy -2.400366 -1.747337)
+			(xy -2.1695 -1.969324) (xy -1.91356 -2.161866) (xy -1.63628 -2.322156) (xy -1.341701 -2.447856) (xy -1.034119 -2.537134)
+			(xy -0.718018 -2.588688) (xy -0.394489 -2.60191)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "93efdaf1-d918-4fbd-bb8b-9a0ee5b67a17")
+	)
+	(fp_line
+		(start 0 0)
+		(end 2.7 0)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "f24f9b7f-a6f8-41f8-b977-15b2f8755e53")
+	)
+	(fp_circle
+		(center 5 0)
+		(end 7.3 0)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "ecad829d-16d6-46f9-95b9-4e3b8a962c6b")
+	)
+	(pad "1" thru_hole circle
+		(at 0.03 0)
+		(size 4.064 4.064)
+		(drill 2.794)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "8c4e6ae9-1911-4bd1-9251-fe763f2e1e13")
+	)
+	(embedded_fonts no)
+)

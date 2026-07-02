@@ -1,0 +1,150 @@
+(footprint "BATTCON_9V"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "PCMOUNT 9V Battery Holder\n\nhttp://www.memoryprotectiondevices.com/datasheets/BC9VPC-datasheet.pdf Datasheet (MPD BC9VPC)\n\nDevices Using\n\n• BATTERY")
+	(property "Reference" "REF**"
+		(at -53.34 6.35 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "da98942d-2b44-428e-899e-18bff683e243")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "BATTCON_9V"
+		(at -25.4 6.35 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c6555d5e-5c13-4354-b319-7f69055738b8")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9ff8eedf-3377-4d11-abcb-1d3935ba42c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2d1618b7-041b-448c-929d-138ee8101fd8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -53.0098 -8.5598)
+		(end 1.9304 -8.5598)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b7a20a97-e1d6-451c-a3fd-0c02dfe53161")
+	)
+	(fp_line
+		(start -53.0098 21.4122)
+		(end -53.0098 -8.5598)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "faae2bd0-652e-4c32-a8aa-1ace1cfd0d10")
+	)
+	(fp_line
+		(start 1.9304 -8.5598)
+		(end 1.9304 21.4122)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d3f0c06b-ea77-4d45-beee-428b7fd6c313")
+	)
+	(fp_line
+		(start 1.9304 21.4122)
+		(end -53.0098 21.4122)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e0e4db36-38c8-4344-85e0-247e32549702")
+	)
+	(fp_circle
+		(center -39.2684 -4.7498)
+		(end -37.9984 -4.7498)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9a23f882-c1d9-4340-a0f5-a8bdfc03eb5e")
+	)
+	(fp_circle
+		(center -25.781 17.6022)
+		(end -24.511 17.6022)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6494ab9e-6c43-4456-85aa-5d51306575a1")
+	)
+	(fp_circle
+		(center -12.2936 -4.7498)
+		(end -11.0236 -4.7498)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "76c5f8bf-afc0-477f-9baf-1a643faa3e92")
+	)
+	(pad "+" thru_hole circle
+		(at 0 0)
+		(size 2.8575 2.8575)
+		(drill 1.905)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "d6bc21be-7d9d-463b-9df7-8872d2123a2f")
+	)
+	(pad "-" thru_hole circle
+		(at 0 12.954)
+		(size 2.8575 2.8575)
+		(drill 1.905)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "095ff4d8-0131-43e7-9420-2e5d5a1e675e")
+	)
+	(embedded_fonts no)
+)

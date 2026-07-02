@@ -1,0 +1,173 @@
+(footprint "LED-TRICOLOR-SMD"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Tri-Color SMD\n\nSpecifications:\n\n• Pin count: 4\n• Pin pitch: 2.0mm\n• Area: 2.6mm x 3.2mm\n\nDatasheet referenced for footprint:https://www.sparkfun.com/datasheets/Components/DJS-BRGBC-TR8.pdf  DJS-BRGBC-TR8\n\nExample device(s):\n\nTRI-COLOR LED")
+	(property "Reference" "REF**"
+		(at 0 -1.778 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2079602f-a39f-4bff-8144-8462878c371f")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "LED-TRICOLOR-SMD"
+		(at 0 1.905 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "12b078ed-0770-4b45-bcd7-1285825f2cea")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f62bb6bc-71d1-402a-b45e-3b3911b8dd87")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f41ca473-62bc-4913-833f-d3099bcf468f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.3 -1.6)
+		(end 1.3 -1.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b50fabd0-b756-4bf1-b946-2af26d688f7e")
+	)
+	(fp_line
+		(start -1.3 -1.3)
+		(end -1.3 -1.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e2f66466-1b54-4325-bad2-0ab2acfc095f")
+	)
+	(fp_line
+		(start -1.3 1.3)
+		(end -1.3 1.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e7db321-2ecb-45b4-882d-0fb8e66ca051")
+	)
+	(fp_line
+		(start -1.3 1.6)
+		(end 1.3 1.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d887e42d-eef9-4ef7-ac32-e8c5bb776152")
+	)
+	(fp_line
+		(start 1.3 -1.6)
+		(end 1.3 -1.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e2fcbd0d-68fa-4e31-b093-04f493956d86")
+	)
+	(fp_line
+		(start 1.3 1.6)
+		(end 1.3 1.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1138e75e-c7a7-4212-9a2a-2a37cff837e9")
+	)
+	(fp_line
+		(start 1.6 0)
+		(end 1.8 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f5817002-a3b5-4977-b54d-3a4d7012e50f")
+	)
+	(fp_line
+		(start 1.6 0)
+		(end 1.8 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55a66044-b46b-479d-a3e3-fd4649f8cadc")
+	)
+	(pad "A" smd rect
+		(at 1.5 -0.7 90)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "d61d4009-5f1d-49c1-b9ab-f4b898934178")
+	)
+	(pad "B" smd rect
+		(at -1.5 -0.7 90)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "89a922bd-13b1-4bb0-a1f3-df4cda0c75dd")
+	)
+	(pad "G" smd rect
+		(at -1.5 0.7 90)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "852bcff2-04d3-4f23-bb89-a2d69ef6594a")
+	)
+	(pad "R" smd rect
+		(at 1.5 0.7 90)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "de511cf3-c4a8-413b-90dd-fdd5de0de59f")
+	)
+	(embedded_fonts no)
+)

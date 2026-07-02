@@ -1,0 +1,235 @@
+(footprint "INDUCTOR_3.9UH"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "5mm x 5mm sized inductor\n\nMechanical Specifications:\n\n• Pad Size: 4.2mm x 1.6mm\n• Pin count: 2\n• Pin pitch:3.9mm\n• Package Size: 5mm x 5mm\n\nDatasheet referenced for footprint")
+	(property "Reference" "REF**"
+		(at -1.45 3.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6a0a6aed-af02-48ff-b26c-22369f8d2873")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "INDUCTOR_3.9UH"
+		(at -1.7 -3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "49a7b9b5-0b4c-472e-b749-856ffaf21aa1")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ffbfea4a-15bf-4bd4-905f-16d1e6dd76bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "865b107c-6d03-4295-a85a-f490a131f389")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.5 -2.45)
+		(end -2.3 -2.45)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a5c8339f-abb8-4038-80e8-0bd60b83a1c1")
+	)
+	(fp_line
+		(start -2.5 -1.95)
+		(end -2.5 -2.45)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f850e85-f694-4f3c-bc69-6aa07570527d")
+	)
+	(fp_line
+		(start -2.5 2.55)
+		(end -2.5 2.05)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ebc69e5d-474b-49f1-bb46-f48bf967fb37")
+	)
+	(fp_line
+		(start -2.3 2.55)
+		(end -2.5 2.55)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f8856768-d78c-4e18-aea2-907671b23683")
+	)
+	(fp_line
+		(start 2.3 -2.45)
+		(end 2.5 -2.45)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a35cfe3-db4d-4879-a84c-887de2b04eaa")
+	)
+	(fp_line
+		(start 2.5 -2.45)
+		(end 2.5 -1.95)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2162e10b-aa82-4153-8b22-be51d915342d")
+	)
+	(fp_line
+		(start 2.5 2.05)
+		(end 2.5 2.55)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6296ce02-e217-4798-bc63-fa6c9efc8740")
+	)
+	(fp_line
+		(start 2.5 2.55)
+		(end 2.3 2.55)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e938b094-6b1f-4cd5-ac8b-1a3f27932485")
+	)
+	(fp_line
+		(start -2.65 -2.8)
+		(end -2.65 2.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6769e58d-8859-4323-b825-0a1e9dfc80e0")
+	)
+	(fp_line
+		(start -2.65 2.9)
+		(end 2.65 2.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "98da2e41-507e-4e64-9528-bd42456d5703")
+	)
+	(fp_line
+		(start 2.65 -2.8)
+		(end -2.65 -2.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eba1afa8-0c31-43f1-87dd-f8c1db2a9d25")
+	)
+	(fp_line
+		(start 2.65 2.9)
+		(end 2.65 -2.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1ea01b4f-11d4-4aa1-bce3-48d2f07f1747")
+	)
+	(fp_line
+		(start -2.5 -2.45)
+		(end -2.5 2.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1e78140c-2c40-48f1-b05e-039cecde449b")
+	)
+	(fp_line
+		(start -2.5 2.55)
+		(end 2.5 2.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8ce21a11-26bb-4d16-bc42-529745fa2d74")
+	)
+	(fp_line
+		(start 2.5 -2.45)
+		(end -2.5 -2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a0910ef0-04ce-4173-a85a-3095e315a990")
+	)
+	(fp_line
+		(start 2.5 2.55)
+		(end 2.5 -2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1e2bb315-b738-43bc-9af1-8943cda3dcb7")
+	)
+	(pad "P$1" smd rect
+		(at 0 2)
+		(size 4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "1b54df21-4b5a-40f5-89d4-33303baea0a4")
+	)
+	(pad "P$2" smd rect
+		(at 0 -1.9)
+		(size 4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "1c6f9593-6f28-456f-851f-cc7f7e6f77fc")
+	)
+	(embedded_fonts no)
+)

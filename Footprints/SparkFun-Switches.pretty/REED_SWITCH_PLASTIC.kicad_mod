@@ -1,0 +1,157 @@
+(footprint "REED_SWITCH_PLASTIC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Reed Switch - Insulated Case - PTH\n\nA reed switch is a magnetically-actuated switch. When the device is exposed to a magnetic field, the two ferrous materials inside the switch pull together and the switch closes.\n\nhttps://cdn.sparkfun.com/datasheets/Dev/LilyPad/RS-01C.jpg Datasheet (RS-01C)")
+	(property "Reference" "REF**"
+		(at 0 -1.778 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d808a9f6-755f-48d1-84b3-f3495acc6fdb")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "REED_SWITCH_PLASTIC"
+		(at 0 1.778 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d51606e0-210f-42a4-bcdb-c93e8ee9ed53")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f92abdb9-bf19-4c40-9071-048783761666")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5dc5afd4-5720-45ea-8bb4-93f39dfba8a4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.5 -1.65)
+		(end 7.5 -1.65)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cc787087-e731-47c1-aa26-0d7a0d9de225")
+	)
+	(fp_line
+		(start -7.5 0)
+		(end -7.72 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c1fb2da-34d8-4633-8340-210e85182cb4")
+	)
+	(fp_line
+		(start -7.5 0)
+		(end -7.5 -1.65)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f0863bec-cb90-4992-91c4-3f2854f6195c")
+	)
+	(fp_line
+		(start -7.5 1.65)
+		(end -7.5 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc5c81c7-0e99-4d1b-b682-7ce85887d5bb")
+	)
+	(fp_line
+		(start -7.5 1.65)
+		(end 7.5 1.65)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "154857bf-653d-4e55-a604-052b0d4152a2")
+	)
+	(fp_line
+		(start 7.5 -1.65)
+		(end 7.5 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b70bd8ec-858f-4bc1-abb7-124d37694f6c")
+	)
+	(fp_line
+		(start 7.5 0)
+		(end 7.5 1.65)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3699c8db-b8d9-4835-a8f8-9a131a1a5cba")
+	)
+	(fp_line
+		(start 7.5 0)
+		(end 7.72 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c4e3d887-5d26-4fad-89c2-940f04c1f9df")
+	)
+	(pad "P$1" thru_hole circle
+		(at -8.89 0)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "69d40217-a86f-41a8-94ef-64552750d8d7")
+	)
+	(pad "P$2" thru_hole circle
+		(at 8.89 0)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "22828de0-bdff-45c7-aa8d-dc8ab9102121")
+	)
+	(embedded_fonts no)
+)

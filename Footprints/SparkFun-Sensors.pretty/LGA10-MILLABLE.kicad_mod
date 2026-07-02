@@ -1,0 +1,404 @@
+(footprint "LGA10-MILLABLE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "10-pin LGA package - 2.7 x 4.0mm, 0.6mm pitch\n\nPackage specifications:\n\n• Pin Count: 10 (+ exposed pad)\n• Dimensions: 2.7mm x 4.0mm x 1.1mm\n• Pitch: 0.6mm\n\nUsed by:\n\n• CCS811")
+	(property "Reference" "REF**"
+		(at -1.27 -2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "7640adbe-2021-4fb9-85c7-ef9c2508879c")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "LGA10-MILLABLE"
+		(at -1.27 3.175 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "994cc505-ab19-4a26-a379-d649668b77ef")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1d33570-abf2-4f3c-9e75-1a8d95e2566c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bbdd0efd-259e-4c36-b5c4-6154c10b818b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0.65 1.25) (xy -0.65 1.25) (xy -0.65 -0.960355) (xy -0.360355 -1.25) (xy 0.65 -1.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "a5c9a326-d0a2-4e97-8525-27203f769145")
+	)
+	(fp_line
+		(start -1.6 -2.1)
+		(end -1.6 2.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "af1b6f1a-43d2-4506-a135-542d8ca51152")
+	)
+	(fp_line
+		(start -1.6 2.1)
+		(end 1.6 2.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "35d51189-5945-4b67-9e6f-f4356bda6f81")
+	)
+	(fp_line
+		(start 1.6 -2.1)
+		(end -1.6 -2.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9daf3df8-902b-4ea5-b12f-1297b364eb32")
+	)
+	(fp_line
+		(start 1.6 2.1)
+		(end 1.6 -2.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "12c22f71-0008-4de6-b10d-34a08df18eba")
+	)
+	(fp_circle
+		(center -1.8 -2.3)
+		(end -1.672525 -2.3)
+		(stroke
+			(width 0.25495)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "afb378a0-377a-4805-b8e2-2ef45377310d")
+	)
+	(fp_poly
+		(pts
+			(xy -0.358962 0.3) (xy 0.358962 0.3) (xy 0.358962 -0.4) (xy -0.358962 -0.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "71279888-e775-4313-9ab9-32a721c400cd")
+	)
+	(fp_line
+		(start -1.35 -2)
+		(end -1.35 2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9c2e8b89-1a2e-4c10-bb0d-0a3d32405785")
+	)
+	(fp_line
+		(start -1.35 2)
+		(end 1.35 2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c6993a9f-ca46-49d2-9f3d-c5d68e6fcdfa")
+	)
+	(fp_line
+		(start 1.35 -2)
+		(end -1.35 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e7bc9c87-ff11-48d9-b947-2114212dedce")
+	)
+	(fp_line
+		(start 1.35 2)
+		(end 1.35 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "af9bce95-4456-423f-a6b0-798ce5c9c994")
+	)
+	(fp_poly
+		(pts
+			(xy -1.35 -1.05) (xy -0.85 -1.05) (xy -0.85 -1.35) (xy -1.35 -1.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "ef742c37-61ef-477c-8587-148328c6d4c2")
+	)
+	(fp_poly
+		(pts
+			(xy -1.35 -0.45) (xy -0.85 -0.45) (xy -0.85 -0.75) (xy -1.35 -0.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "49d41c40-9716-4d81-87d7-4512e48be95f")
+	)
+	(fp_poly
+		(pts
+			(xy -1.35 0.15) (xy -0.85 0.15) (xy -0.85 -0.15) (xy -1.35 -0.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "c1fd82a2-452c-4c7c-8997-a1385eff83ca")
+	)
+	(fp_poly
+		(pts
+			(xy -1.35 0.75) (xy -0.85 0.75) (xy -0.85 0.45) (xy -1.35 0.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "ed44f653-77ff-453e-9b2b-42f4812de6dd")
+	)
+	(fp_poly
+		(pts
+			(xy -1.35 1.35) (xy -0.85 1.35) (xy -0.85 1.05) (xy -1.35 1.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "c4265433-ffc4-4bff-9394-36f4ac1ff39c")
+	)
+	(fp_poly
+		(pts
+			(xy 0.85 -1.05) (xy 1.35 -1.05) (xy 1.35 -1.35) (xy 0.85 -1.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "16a9f0bc-a50c-4470-b1b4-281c79ec1449")
+	)
+	(fp_poly
+		(pts
+			(xy 0.85 -0.45) (xy 1.35 -0.45) (xy 1.35 -0.75) (xy 0.85 -0.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "3a73e911-07fe-46d8-97be-5aead655860d")
+	)
+	(fp_poly
+		(pts
+			(xy 0.85 0.15) (xy 1.35 0.15) (xy 1.35 -0.15) (xy 0.85 -0.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "cd6acf82-8435-4281-9c0d-8d2f153e7624")
+	)
+	(fp_poly
+		(pts
+			(xy 0.85 0.75) (xy 1.35 0.75) (xy 1.35 0.45) (xy 0.85 0.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "4f668b79-973e-4558-b732-e5200ddc1502")
+	)
+	(fp_poly
+		(pts
+			(xy 0.85 1.35) (xy 1.35 1.35) (xy 1.35 1.05) (xy 0.85 1.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "105ef843-99b4-46a7-93c3-88694a53f125")
+	)
+	(fp_poly
+		(pts
+			(xy 0.6005 1.2005) (xy -0.6005 1.2005) (xy -0.6005 -0.900207) (xy -0.300207 -1.2005) (xy 0.6005 -1.2005)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "033a1a20-7005-4001-92c6-c5a37dc5ddf0")
+	)
+	(pad "1" smd rect
+		(at -1.1 -1.2)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "e48e5b6f-6d30-49d2-84b8-9650fb6af33c")
+	)
+	(pad "2" smd rect
+		(at -1.1 -0.6)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "f950b6d5-7840-4bf2-a284-20c23fb3d56d")
+	)
+	(pad "3" smd rect
+		(at -1.1 0)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "bd786242-29cf-40bd-90c9-29308dfb4b60")
+	)
+	(pad "4" smd rect
+		(at -1.1 0.6)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "38ebcf99-27b2-4a2f-bd7a-70994d42f965")
+	)
+	(pad "5" smd rect
+		(at -1.1 1.2)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "df251e06-643d-4100-9fe2-c5a92d6e24a9")
+	)
+	(pad "6" smd rect
+		(at 1.1 1.2 180)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "f07d1977-e1bc-4ae5-8618-81190a137d82")
+	)
+	(pad "7" smd rect
+		(at 1.1 0.6 180)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "d4523b27-8157-40d3-9d7f-0db80710c8ec")
+	)
+	(pad "8" smd rect
+		(at 1.1 0 180)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "8382ae8e-a7db-474a-90cf-a086165627cb")
+	)
+	(pad "9" smd rect
+		(at 1.1 -0.6 180)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "64030034-7b0f-4c3c-ad3e-3d4ef2b74b5c")
+	)
+	(pad "10" smd rect
+		(at 1.1 -1.2 180)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "91b5de9f-29de-4cc9-8096-6d75a06062a9")
+	)
+	(pad "EP" smd rect
+		(at 0 0)
+		(size 0.8 2.45)
+		(layers "F.Cu")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(zone_connect 2)
+		(thermal_bridge_angle 0)
+		(uuid "2db7fab1-6512-41c7-b928-b43761531a0e")
+	)
+	(embedded_fonts no)
+)

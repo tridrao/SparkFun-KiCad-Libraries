@@ -1,0 +1,128 @@
+(footprint "SMA-THREADED-KEYED"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "aaa0094f-e7c5-4cc9-a100-6fdff48e2192")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8d9fdcc0-bef9-4bda-bf40-f6927f0f0db2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4f52d43-788b-47cc-b309-c23f55ac9409")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "adde4585-c6af-4a95-8964-8ef6f442a79c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 5.08 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "3a3bb4d2-4046-43ed-8317-b4c922934152")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 5.08 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e2288a65-6a29-4fbf-8468-09a32a789929")
+	)
+	(fp_line
+		(start 2.7 -1.7)
+		(end 2.7 1.7)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "866647af-819f-4d43-ad51-839245b1702b")
+	)
+	(fp_arc
+		(start 2.7 1.7)
+		(mid -3.186083 0)
+		(end 2.7 -1.7)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c10c54a8-46af-4024-9c5c-751fe958b9aa")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 5.08 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6f9abfdb-220e-4ce3-96f0-fa3b1d341cfd")
+	)
+	(fp_text user "Route\nOut"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c7d49d33-8ee7-47eb-a2d0-f89deee27f38")
+		(effects
+			(font
+				(size 0.6477 0.6477)
+				(thickness 0.1143)
+			)
+		)
+	)
+	(fp_text user "Anti-Slip Washer"
+		(at 0 3.81 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c398db2d-c4c2-458a-943a-6758bcd54304")
+		(effects
+			(font
+				(size 0.2159 0.2159)
+				(thickness 0.0381)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

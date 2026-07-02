@@ -1,0 +1,203 @@
+(footprint "JST-2-SMD-VERT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "JST-Vertical Male Header SMT\n\nSpecifications:\n\n• Pin count: 2\n• Pin pitch: 2mm\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• CONN_02")
+	(property "Reference" "REF**"
+		(at -3.81 -3.302 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a2d90ee2-c306-4492-aab4-f8ca4d8629a3")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "JST-2-SMD-VERT"
+		(at -3.81 -2.21 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d3042b0e-bf0f-434d-8408-acd7fd4cdae6")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b119e62-921b-4a59-be1b-c8a74348f1b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9569d69d-bed3-4872-b22d-e29b7cdaa33d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.1 -3)
+		(end -4.1 -2.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f5bae9a-b98c-4e25-af4f-6f43a45718c5")
+	)
+	(fp_line
+		(start -4.1 -3)
+		(end 4.2 -3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fd8ad823-3039-43dc-acd9-2730ecfe995d")
+	)
+	(fp_line
+		(start -4.1 2.1)
+		(end -4.1 1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "359f19a6-3aa7-4127-b9d8-e62c6db3164c")
+	)
+	(fp_line
+		(start -2 2.1)
+		(end -4.1 2.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0278a3bf-7fc1-4754-a2ab-92fd0865808c")
+	)
+	(fp_line
+		(start 2 2.1)
+		(end 4.2 2.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f4c7d32-6528-40b8-9257-4787c2c0b724")
+	)
+	(fp_line
+		(start 4.2 -3)
+		(end 4.2 -2.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "31277355-b36f-4d10-9fa1-c39a7c539570")
+	)
+	(fp_line
+		(start 4.2 2.1)
+		(end 4.2 1.7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bd4e42af-50a8-404d-a7b0-06068e698813")
+	)
+	(fp_line
+		(start -4.1 -2.97)
+		(end 4.2 -2.97)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f2c8e44e-845f-48b6-b4ca-5ab2f205b210")
+	)
+	(fp_line
+		(start -4.1 2.13)
+		(end -4.1 -2.97)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d1400575-9dbe-4172-a8eb-a6f6d9a108ae")
+	)
+	(fp_line
+		(start 4.2 -2.97)
+		(end 4.2 2.13)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "531a5846-6b7f-411a-8a54-64439ed67fb7")
+	)
+	(fp_line
+		(start 4.2 2.13)
+		(end -4.1 2.13)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "080d8332-cf7d-4eec-8982-c20464fafea2")
+	)
+	(pad "GND" smd rect
+		(at 1 2)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "dd3490e2-c528-4e84-9729-92cc82e17307")
+	)
+	(pad "P$1" smd rect
+		(at -3.4 -0.27 90)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "86ab38f2-a921-4a76-b70e-f3747a8ccda2")
+	)
+	(pad "P$2" smd rect
+		(at 3.4 -0.27 90)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "a2a74691-6d2b-4a87-b4f7-924352f6097a")
+	)
+	(pad "VCC" smd rect
+		(at -1 2)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "5d220786-6091-43d5-a7fd-c3be18d4d4c6")
+	)
+	(embedded_fonts no)
+)

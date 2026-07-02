@@ -1,0 +1,145 @@
+(footprint "ANT-2.4GHZ-8.0X1.0MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2.4GHz Chip Antenna - 8.0x1.0mm\n\nPackage for Johanson Technology 2500AT44M0400E - 2.4GHz SMD antenna.\n\nhttp://www.mouser.com/ds/2/611/antenna_2500at44m0400-242425.pdf Datasheet")
+	(property "Reference" "REF**"
+		(at 0 -0.635 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "23f8c004-5461-4697-b2f6-2fdf3f78ad70")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "ANT-2.4GHZ-8.0X1.0MM"
+		(at 0 0.635 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2cd588b4-4c88-4a21-ae22-84e2c01ebab6")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "636c5884-8cc0-409b-9a88-c250fcc6c130")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f9d26f21-91da-429e-9e78-6c610dd722be")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.5 -0.5)
+		(end -4.5 0.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a7cef883-daa6-45fd-80fe-795c77178214")
+	)
+	(fp_line
+		(start -3 -0.7)
+		(end 3 -0.7)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "87b39bb0-335b-4655-a8d3-6a36df28063a")
+	)
+	(fp_line
+		(start 3 0.7)
+		(end -3 0.7)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f9337fd0-e890-4b07-9062-cdd4c69cc9b7")
+	)
+	(fp_line
+		(start -4 -0.5)
+		(end 4 -0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5db9414d-f760-4dca-9596-a77627cd352a")
+	)
+	(fp_line
+		(start -4 0.5)
+		(end -4 -0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d5f3e79f-d108-42a1-a920-c7b990df5d3f")
+	)
+	(fp_line
+		(start 4 -0.5)
+		(end 4 0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aabc2cc9-b4fa-4a8b-b8be-c99328953660")
+	)
+	(fp_line
+		(start 4 0.5)
+		(end -4 0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bfe5f357-8147-4426-90d5-0509ef08bf4b")
+	)
+	(pad "FEED" smd rect
+		(at -3.75 0)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "aaf53de2-04a6-4642-aa18-a2ff7fe0ffe9")
+	)
+	(pad "NC" smd rect
+		(at 3.75 0)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "50d83631-d739-4689-83da-916709734ea1")
+	)
+	(embedded_fonts no)
+)

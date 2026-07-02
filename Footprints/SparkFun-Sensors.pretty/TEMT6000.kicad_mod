@@ -1,0 +1,134 @@
+(footprint "TEMT6000"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "3-Pin TEMT6000 Ambient Light Sensor\n\nhttps://www.sparkfun.com/datasheets/Sensors/Imaging/TEMT6000.pdf Datasheet\n\nSpecifications:\n\n• Pin Count: 3\n• Dimensions: 2.0 x 4.0 x 1.05 mm\n• Pitch: 1.0 mm\n\nDevices Using:\n\n• LIGHT_SENSOR")
+	(property "Reference" "REF**"
+		(at 0 -1.27 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f429cb45-56a4-4fc6-9ddf-187c9d94d25c")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "TEMT6000"
+		(at 0 1.27 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ac6c2c79-783a-49f0-a998-ec577b43afd0")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b64b77bd-0909-456f-a476-9dcf86db303c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "93365314-2856-4829-9e19-13ab78b4bdfe")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2 0.05)
+		(end -2 -0.05)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0853adf-411e-4b4c-8a05-6df879ecd722")
+	)
+	(fp_line
+		(start 2 -0.97)
+		(end -0.96 -0.97)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2c980877-d377-4197-98c6-125874aded4d")
+	)
+	(fp_line
+		(start 2 -0.76)
+		(end 2 -0.97)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ef122cb1-5fc5-45d1-9fbf-c44233b5df20")
+	)
+	(fp_line
+		(start 2 0.76)
+		(end 2 0.99)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "30bf6131-bc32-41fc-9727-f8cd25466de4")
+	)
+	(fp_line
+		(start 2 0.99)
+		(end -0.99 0.99)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "83319450-27b1-48c9-a7b9-d3657f4e7ce7")
+	)
+	(pad "BASE" smd rect
+		(at -1.87 0.65)
+		(size 1.1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "6c9dacc5-8e2b-4d26-8d22-d567cf2b3b63")
+	)
+	(pad "COLLECTOR" smd rect
+		(at 1.86 -0.01)
+		(size 1.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "2864e372-dae3-472d-880b-c29b71301e2f")
+	)
+	(pad "EMITTER" smd rect
+		(at -1.87 -0.65)
+		(size 1.1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "b263e627-a84a-455d-8154-15e56759376a")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,177 @@
+(footprint "POWER_JACK_PTH_BREAD"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DC Barrel Power Jack/Connector Breadboard Compatible Breadboard-friendly pins.  5.5mm jack, 2.1mm center pole diameter\n\nSpecifications:\n\n• Pin count: 3\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• POWER_JACK")
+	(property "Reference" "REF**"
+		(at -1.5748 -2.159 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4a436d92-2760-4dba-b424-35b1b54b706f")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "POWER_JACK_PTH_BREAD"
+		(at -1.905 -1.143 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "170e4012-621e-4d64-9f75-5cba98c1e092")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8ab593dd-9ef7-4dbe-ba52-3781dd7a8302")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e3fdc970-6669-428d-a684-b3518c5c35f4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.5 -14.6)
+		(end -0.9 -14.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "96eb0ec5-3898-4aad-889d-88d52f0913b2")
+	)
+	(fp_line
+		(start -4.5 -3.6)
+		(end -4.5 -14.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ff30a4f-1a21-45ab-a58a-f8cee974311b")
+	)
+	(fp_line
+		(start -4.5 -3.6)
+		(end 4.5 -3.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9bffe7fa-9476-47cd-96af-a44d88bc785a")
+	)
+	(fp_line
+		(start 4.5 -14.6)
+		(end 0.9 -14.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3a05f972-6b62-4298-8147-3306736549d5")
+	)
+	(fp_line
+		(start 4.5 -14.6)
+		(end 4.5 -11.9)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9d79f5fb-2ea4-4a3f-a26b-502a05f091a0")
+	)
+	(fp_line
+		(start 4.5 -3.6)
+		(end 4.5 -9.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "75738ff5-a6c6-4e33-b34d-3e64c600f44e")
+	)
+	(fp_line
+		(start -4.5 -3.6)
+		(end -4.5 -0.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "94816402-3cdd-47da-99d4-c119df726c8a")
+	)
+	(fp_line
+		(start 4.5 -0.1)
+		(end -4.5 -0.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b51f292d-bcb1-40b6-8489-c3f15d7eaec6")
+	)
+	(fp_line
+		(start 4.5 -0.1)
+		(end 4.5 -3.4)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8d0cc4fc-d697-49e3-a3d7-6efdbfca4593")
+	)
+	(pad "GND" thru_hole circle
+		(at 0 -7.9)
+		(size 1.95 1.95)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "d6f177d3-422b-41c0-a697-84fd4f37fa78")
+	)
+	(pad "GNDBREAK" thru_hole circle
+		(at 4.8 -10.7 90)
+		(size 1.95 1.95)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "f34b9daa-0559-42d6-bb07-1c63c6082288")
+	)
+	(pad "PWR" thru_hole circle
+		(at 0 -13.7)
+		(size 1.95 1.95)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "3eb106d2-3da4-4329-b7a0-b31a17f59f83")
+	)
+	(embedded_fonts no)
+)

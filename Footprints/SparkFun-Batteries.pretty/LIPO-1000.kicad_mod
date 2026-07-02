@@ -1,0 +1,97 @@
+(footprint "LIPO-1000"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "1000mAh Lithium Polymer (LiPo) Battery Outline\n\nhttps://www.sparkfun.com/products/13813 Product Page\n\nDevices Using\n\n• LIPO-OUTLINE")
+	(property "Reference" "REF**"
+		(at 16.78 -50.994 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "661f8f4d-d305-48d0-a5b1-86970e36ac06")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "LIPO-1000"
+		(at 16.78 -50.586 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1ca5b81d-c6e2-4810-8193-a61bcb92f829")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84a8166e-7580-46a8-b231-4fd8fd40e64f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "447335f2-ee15-4618-88a3-0c876fecdfd6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -16 -25)
+		(end -16 25)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e24c5e0e-abe5-4b35-a6af-9b91e1c094be")
+	)
+	(fp_line
+		(start -16 25)
+		(end 16 25)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "65987216-d895-451a-ac5c-dd0af8f80d79")
+	)
+	(fp_line
+		(start 16 -25)
+		(end -16 -25)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a82b0c60-6fcf-4f8d-9cce-1f695093c976")
+	)
+	(fp_line
+		(start 16 25)
+		(end 16 -25)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8db507e3-93db-4f6d-9904-ad29be6323f8")
+	)
+	(embedded_fonts no)
+)

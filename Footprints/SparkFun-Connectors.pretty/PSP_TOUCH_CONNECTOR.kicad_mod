@@ -1,0 +1,173 @@
+(footprint "PSP_TOUCH_CONNECTOR"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SMD PSP Touch Screen Connector\n\nSpecifications:\n\n• Pin count: 4\n• Pin pitch: 1mm\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• PSP_TOUCH_CONNECTOR")
+	(property "Reference" "REF**"
+		(at -3.048 -1.016 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2cb28669-5ede-400e-9450-35afc8b8bad3")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left top)
+		)
+	)
+	(property "Value" "PSP_TOUCH_CONNECTOR"
+		(at -3.048 3.85 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d0de4914-dee7-4d66-ad5f-716a63c479d7")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78dcc661-a67d-4087-98e4-b490a2ca0557")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6db14536-124d-40c0-bf02-2f99e5c782e5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.7 3.55)
+		(end -3.7 4.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9dfbcb72-0b34-4d65-a966-55d15434911d")
+	)
+	(fp_line
+		(start -3 4.25)
+		(end -3.7 4.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4e368142-00a1-49f2-8c09-fcd6cd7d3a39")
+	)
+	(fp_line
+		(start 3 4.25)
+		(end 3.7 4.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7b8034f6-ee48-4b5b-9896-e9ce0c3414be")
+	)
+	(fp_line
+		(start 3.7 3.55)
+		(end 3.7 4.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "87d0f91b-7f08-4a11-b351-d52c71af75e5")
+	)
+	(fp_line
+		(start -3.5 -1.5)
+		(end 3.5 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a05239f4-36fa-4c26-b49d-4041d94752ed")
+	)
+	(fp_line
+		(start -3.5 4)
+		(end -3.5 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d435e70a-dac7-49f3-aaec-5a5fd2c44603")
+	)
+	(fp_line
+		(start -3.5 4)
+		(end 3.5 4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6f33b760-8e93-4843-9e3d-f336790d6490")
+	)
+	(fp_line
+		(start 3.5 4)
+		(end 3.5 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9890e8fb-e011-4462-b119-5840a77c3adc")
+	)
+	(pad "X1" smd rect
+		(at 1.5 -2.85 90)
+		(size 2.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "dab579d6-a801-483a-9301-c1c7c41ca90d")
+	)
+	(pad "X2" smd rect
+		(at -0.5 -2.85 90)
+		(size 2.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "faad7022-624a-48e8-b73e-a7a43f808d5b")
+	)
+	(pad "Y1" smd rect
+		(at -1.5 -2.85 90)
+		(size 2.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "c5cc6758-cc48-461d-8a01-555587397c6c")
+	)
+	(pad "Y2" smd rect
+		(at 0.5 -2.85 90)
+		(size 2.3 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "a96fe5e5-1a30-45c3-b9e2-b5b7f9b0122a")
+	)
+	(embedded_fonts no)
+)

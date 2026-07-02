@@ -1,0 +1,252 @@
+(footprint "ATLAS_CONDUCTIVITY"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "2cd24e1b-9e9b-4245-a3c4-16cc0c6e38d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "e59b0797-b3df-47a0-84a6-80d9fcc312ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6affe670-a3c6-44c5-a615-a1345dcf652a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6a624fc9-472f-403b-aa67-6590fdf0212e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -15.24)
+		(end 0 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "75f14e41-56a5-4e1b-8c09-819d8c85b73c")
+	)
+	(fp_line
+		(start 0 0)
+		(end 20.32 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aa238c90-3180-42e9-a35c-53e4410c9eb7")
+	)
+	(fp_line
+		(start 20.32 -15.24)
+		(end 0 -15.24)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2e54383d-7bc4-461c-b0b5-f775c9634b58")
+	)
+	(fp_line
+		(start 20.32 0)
+		(end 20.32 -15.24)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2f8c11bb-6eaa-4206-812b-d3005db02b76")
+	)
+	(fp_text user "RX/SCL"
+		(at 2.54 -10.16 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ffac7f9b-3cc1-4a3c-b574-afdf0401386b")
+		(effects
+			(font
+				(size 1.0795 1.0795)
+				(thickness 0.1905)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "TX/SDA"
+		(at 2.54 -7.62 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "84d211f9-b93d-4bbf-b75d-c4f8de037f2e")
+		(effects
+			(font
+				(size 1.0795 1.0795)
+				(thickness 0.1905)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "GND"
+		(at 2.54 -5.08 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a4216be3-830f-4750-9db5-4e491f7dda3a")
+		(effects
+			(font
+				(size 1.0795 1.0795)
+				(thickness 0.1905)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "ATLAS"
+		(at 10.16 -13.97 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "865f260f-7b41-4eae-b242-2eddb1d2b286")
+		(effects
+			(font
+				(size 1.0795 1.0795)
+				(thickness 0.1905)
+			)
+		)
+	)
+	(fp_text user "CONDUCTIVITY"
+		(at 10.16 -1.27 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a0a01a63-679a-46db-bdd5-816fbabd6d51")
+		(effects
+			(font
+				(size 1.0795 1.0795)
+				(thickness 0.1905)
+			)
+		)
+	)
+	(fp_text user "PRB"
+		(at 17.78 -10.16 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "42f07c3b-0fe3-459d-8f22-1233eb8c1fba")
+		(effects
+			(font
+				(size 1.0795 1.0795)
+				(thickness 0.1905)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "PRB"
+		(at 17.78 -7.62 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6210edf0-13b8-4d9e-aa40-f93ac315b8ab")
+		(effects
+			(font
+				(size 1.0795 1.0795)
+				(thickness 0.1905)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "VCC"
+		(at 17.78 -5.08 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "34f9b549-d1ab-4ef8-9988-662d6d351bac")
+		(effects
+			(font
+				(size 1.0795 1.0795)
+				(thickness 0.1905)
+			)
+			(justify right)
+		)
+	)
+	(pad "GND" thru_hole circle
+		(at 1.27 -5.08)
+		(size 1.8796 1.8796)
+		(drill 1.1176)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "8068eff3-945f-4c0d-9e8d-e83646b1097c")
+	)
+	(pad "PRB@1" thru_hole circle
+		(at 19.05 -10.16)
+		(size 1.8796 1.8796)
+		(drill 1.1176)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "66f45c28-7e7c-4da2-97f9-fff8eeb96431")
+	)
+	(pad "PRB@2" thru_hole circle
+		(at 19.05 -7.62)
+		(size 1.8796 1.8796)
+		(drill 1.1176)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "121efcf7-2c01-45c5-b872-bb477903255c")
+	)
+	(pad "RX/SCL" thru_hole circle
+		(at 1.27 -10.16)
+		(size 1.8796 1.8796)
+		(drill 1.1176)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "672a22a1-d449-4a1b-8974-bb447bb1d53e")
+	)
+	(pad "TX/SDA" thru_hole circle
+		(at 1.27 -7.62)
+		(size 1.8796 1.8796)
+		(drill 1.1176)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "0cc6f5dc-7830-4d00-b8aa-5572e816ef98")
+	)
+	(pad "VCC" thru_hole circle
+		(at 19.05 -5.08)
+		(size 1.8796 1.8796)
+		(drill 1.1176)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "793a5aab-793c-4d2f-bcdf-bad9f4207281")
+	)
+	(embedded_fonts no)
+)

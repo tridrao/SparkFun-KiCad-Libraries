@@ -1,0 +1,274 @@
+(footprint "ANT-2.4GHZ-3.2X1.6X1.2MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SMD WiFi/Bluetooth (2.4GHz) Antenna -- 3.2x1.6x1.2mm\n\nFeatures:\n\n• 2450MHz, Bandwidth ≥90MHz\n• Suitable for RoHS compliant reflow\n• Gain 0.5dBi (Peak) / -1dBi (Average)\n• VSWR\n• Small size – 3.2 x 1.6 x 1.2mm (0.125 x 0.62 x 0.047 inch)\n• Non Ground Mounting type.\n• Power Handling 3W Max\n• Matched to 50 Ohm.\n\nDatasheet")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "da55e0db-5fc5-43cd-82b7-39bcb291ff58")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "04a3a907-b67a-40c2-99db-c065e7f3b118")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "137aebb1-1c56-4b10-861f-c0a8e3fb45f7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8518bc38-0ee7-4cf7-bfea-4ff7aa705c8f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.3112 -0.8)
+		(end -2.3112 0.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9dc87926-d045-473e-a7c3-49c2b87c4004")
+	)
+	(fp_line
+		(start -1.092 0.9016)
+		(end 1.092 0.9016)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3d0426b5-28a7-4be0-a6e4-03ff384f00cd")
+	)
+	(fp_line
+		(start 1.092 -0.9016)
+		(end -1.092 -0.9016)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4fc82d7b-d170-4f62-b75f-57ce0d19ad60")
+	)
+	(fp_line
+		(start 2.3112 0.8)
+		(end 2.3112 -0.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5b5b4060-4b7a-49cc-b428-f033097fa224")
+	)
+	(fp_circle
+		(center -1.6764 1.3208)
+		(end -1.5494 1.3208)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "f9af6c19-62ff-4f9e-9492-00f89acea4b3")
+	)
+	(fp_line
+		(start -1.6 -0.8)
+		(end -1.6 0.8)
+		(stroke
+			(width 0.00254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "198ad160-5efe-426d-b631-1cddb46ffd52")
+	)
+	(fp_line
+		(start -1.6 0.8)
+		(end 1.6 0.8)
+		(stroke
+			(width 0.00254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "de96a392-dfbe-4153-8701-1a2596f0f959")
+	)
+	(fp_line
+		(start 1.6 -0.8)
+		(end -1.6 -0.8)
+		(stroke
+			(width 0.00254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d0ce60fd-f2e9-4062-93af-320d5f3f1244")
+	)
+	(fp_line
+		(start 1.6 0.8)
+		(end 1.6 -0.8)
+		(stroke
+			(width 0.00254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8c90ddd1-25f9-4a7a-89d6-3c8519b9490b")
+	)
+	(fp_poly
+		(pts
+			(xy -1.6 0.8) (xy -1.1 0.8) (xy -1.1 -0.8) (xy -1.6 -0.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "a918079d-4e75-40a7-a08c-3e30f49f1485")
+	)
+	(fp_poly
+		(pts
+			(xy 1.1 0.8) (xy 1.6 0.8) (xy 1.6 -0.8) (xy 1.1 -0.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "62f6dc9c-c712-45bf-a4aa-fb2cc69be08d")
+	)
+	(pad "FEED" smd rect
+		(at -1.7 0)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "0578d789-6ddf-45b9-badd-78186c28b874")
+	)
+	(pad "NC" smd rect
+		(at 1.7 0)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "bcaa2daa-d6dd-4f32-8e9a-add0456d5b96")
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "5681824f-649b-41c0-aef0-97ee4bad52d7")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -6 3.9) (xy 13.1 3.9) (xy 13.1 -1.5) (xy -6 -1.5)
+			)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "a8c16630-9603-40a4-b4c1-d7e0d2692ad9")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -6 3.9) (xy 13.1 3.9) (xy 13.1 -1.5) (xy -6 -1.5)
+			)
+		)
+	)
+	(zone
+		(layer "B.Cu")
+		(uuid "f7420747-c439-466a-8d3d-394cb6c61c4b")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -6 3.9) (xy 13.1 3.9) (xy 13.1 -1.5) (xy -6 -1.5)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

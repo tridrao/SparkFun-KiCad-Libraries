@@ -1,0 +1,175 @@
+(footprint "SRN6045"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SRN6045 series  footprint\n\nRoughly based on the recommendation in this http://www.mouser.com/ds/2/54/RN6045-778135.pdf datasheet.")
+	(property "Reference" "REF**"
+		(at 0 -3.223 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e974075e-2dd5-4e63-8e53-48e90170a105")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "SRN6045"
+		(at 0 3.254 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e22ba81f-b399-4356-b1e9-3404b97d3ce5")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1a291ee6-dceb-47d3-ad50-8f6d2564509e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c9f3c7d-5a93-4250-9e01-3008fed95708")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.762 -2.969)
+		(end 0.762 -2.969)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "17c33b37-7b03-4352-8dcc-89e33c351718")
+	)
+	(fp_line
+		(start -0.762 3)
+		(end 0.762 3)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aec8d230-adfe-47cd-8d41-58284551319c")
+	)
+	(fp_line
+		(start -3.175 -2)
+		(end -2.175 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a32e222d-aea1-4aed-b2ae-294d986596fb")
+	)
+	(fp_line
+		(start -3.175 2)
+		(end -3.175 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2958e4ee-07e7-421c-b740-144a6bf1226a")
+	)
+	(fp_line
+		(start -2.175 -3)
+		(end 2.125 -3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bd23cd45-c1e0-450c-8985-6cd8edaadbd4")
+	)
+	(fp_line
+		(start -2.175 3)
+		(end -3.175 2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aa5271ec-9681-4085-8ece-7a03a4b93f3b")
+	)
+	(fp_line
+		(start 2.125 -3)
+		(end 3.125 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "59833a8a-2989-422c-a47e-73e8db9fb3e6")
+	)
+	(fp_line
+		(start 2.125 3)
+		(end -2.175 3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "975a512d-969a-4ce2-8d7b-822b967629d9")
+	)
+	(fp_line
+		(start 3.125 -2)
+		(end 3.125 2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "66e4c75a-a39c-4b63-b38b-52c9898f9902")
+	)
+	(fp_line
+		(start 3.125 2)
+		(end 2.125 3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "35904a83-1ae3-4578-a815-0f498f7187d9")
+	)
+	(pad "1" smd rect
+		(at -2.175 0 90)
+		(size 6 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "c30796ee-f8c0-4151-88cd-a18583ac236e")
+	)
+	(pad "2" smd rect
+		(at 2.125 0 90)
+		(size 6 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "a3c50ef4-6ced-457e-b9cc-ed037abcc226")
+	)
+	(embedded_fonts no)
+)

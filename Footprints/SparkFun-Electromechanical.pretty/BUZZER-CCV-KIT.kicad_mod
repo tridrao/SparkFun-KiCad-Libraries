@@ -1,0 +1,228 @@
+(footprint "BUZZER-CCV-KIT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "9mm Buzzer - SMD (KIT variant)\n\nThis is a small 9mm round speaker that operates around the audible 2kHz range. You can use these speakers to create simple music or user interfaces.\n\nWarning: This is the KIT version of this package. This package has longer pads to aid in hand soldering.\n\nhttp://www.challengeelectronics.com/downloads/sound_transducers/electromagnetic_smd/CEET105A025-16-2545-27MLR.pdf Datasheet\n\nDevices Using\n\n• BUZZER")
+	(property "Reference" "REF**"
+		(at 0 6.223 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "40d7d178-7d19-4001-acf3-42ee84117807")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "BUZZER-CCV-KIT"
+		(at 0 5.715 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b1ac48d9-83f0-491c-9c09-67288a8870b1")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7fe959bf-d5c2-4558-ada7-caff78803e8b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4cfc7970-1f7a-43af-a9e0-abc67b6c37cf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.6 6)
+		(end -2.6 3.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3abe21a7-3e9d-4d34-a56d-c94308202a96")
+	)
+	(fp_line
+		(start -2.6 6)
+		(end 2.6 6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f2f2f395-f449-458f-8d18-4faa18bec1c8")
+	)
+	(fp_line
+		(start 2.6 6)
+		(end 2.6 3.7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8d787f58-c954-46be-aa11-4fa06602c824")
+	)
+	(fp_arc
+		(start -4.2 -1.6)
+		(mid -2.00129 -4.038291)
+		(end 1.270001 -4.318001)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e76b33f7-fb90-4cbe-a4ec-bdeef71e07bc")
+	)
+	(fp_arc
+		(start -2.6 3.6)
+		(mid -2.966573 3.343805)
+		(end -3.302 3.048)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dc82c015-1bc7-4c97-baac-d64bfb7c1d7b")
+	)
+	(fp_arc
+		(start 3.048 -3.302)
+		(mid 3.712443 -2.540845)
+		(end 4.191 -1.651)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3ee99ab9-a89d-4b38-8556-de1dca14d5dc")
+	)
+	(fp_arc
+		(start 4.2 1.6)
+		(mid 3.545723 2.761027)
+		(end 2.6 3.7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fbef5f54-5a5c-4a84-8182-b9bb531989bf")
+	)
+	(fp_line
+		(start -2.6 6)
+		(end -2.6 3.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1b885970-5378-427f-9905-0be883d99d4f")
+	)
+	(fp_line
+		(start 2.6 6)
+		(end -2.6 6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1d1626c0-3823-40e1-8947-1f65670024ab")
+	)
+	(fp_line
+		(start 2.6 6)
+		(end 2.6 3.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "21ea9a3a-d6a6-4190-b38b-f1e10c7ee203")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4.5 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "45dc3a26-5c50-42ae-a1ad-7747cc408e4d")
+	)
+	(fp_poly
+		(pts
+			(xy -5.2 0.75) (xy -2.9 0.75) (xy -2.9 -0.75) (xy -5.2 -0.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "aa0bda20-d055-4eef-b611-bb611f5dce75")
+	)
+	(fp_poly
+		(pts
+			(xy 5.2 -0.75) (xy 2.9 -0.75) (xy 2.9 0.75) (xy 5.2 0.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "47d7bf3c-9eae-459e-88b4-27fd8db14f41")
+	)
+	(pad "" np_thru_hole circle
+		(at -3.9 2.25)
+		(size 0.8 0.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "2e172a15-5db6-45e0-a1dd-391eb9d3349e")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.25 -3.9)
+		(size 0.8 0.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9df290b1-fe7c-40f0-bbb5-63f19453124a")
+	)
+	(pad "+" smd rect
+		(at 4.15 0)
+		(size 3.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "c4fb9528-17cd-4354-b7a7-34be3c92bfbb")
+	)
+	(pad "-" smd rect
+		(at -4.15 0)
+		(size 3.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "bb5c3d2c-4033-4a6f-a679-4f991b185518")
+	)
+	(embedded_fonts no)
+)

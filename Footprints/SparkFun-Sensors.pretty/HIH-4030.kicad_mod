@@ -1,0 +1,213 @@
+(footprint "HIH-4030"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "HIH-4030 Humidity Sensor\n\nhttps://www.sparkfun.com/datasheets/Sensors/Weather/SEN-09569-HIH-4030-datasheet.pdf Datasheet\n\nSpecifications:\n\n• Pin Count: 4\n• Dimensions: 8.59 x 4.17 x 2.67 mm\n• Pitch: 1.27 mm\n\nDevices Using:\n\n• HIH-4030")
+	(property "Reference" "REF**"
+		(at -2.413 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9af4599c-17e2-468e-89b2-c24b526028f3")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "HIH-4030"
+		(at 2.286 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d5efb874-97a8-4bec-b088-c644f19efd2a")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a705fa4-bc06-45cb-8142-6324959aff53")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8361b6cc-f429-40c6-9f67-389ade1b983f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.286 -4.699)
+		(end -1.651 -4.699)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8ac3e53e-2b25-4c44-9619-627904f21f90")
+	)
+	(fp_line
+		(start -2.286 -3.937)
+		(end -2.286 -4.699)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a9886cdb-c64a-4a44-92c4-becd7e157a86")
+	)
+	(fp_line
+		(start -2.159 3.556)
+		(end -2.159 4.191)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53505041-c526-4e86-885a-ab081d141d80")
+	)
+	(fp_line
+		(start -2.159 4.191)
+		(end -1.778 4.191)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6561638-bf3f-4ae8-ab01-f807af88cf82")
+	)
+	(fp_line
+		(start 1.778 4.191)
+		(end 2.159 4.191)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a2e06681-7f68-45bf-aeb9-039d6b83d52d")
+	)
+	(fp_line
+		(start 2.159 -4.699)
+		(end 1.651 -4.699)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8ec08031-b778-4cf8-b71d-ce20350d6bbc")
+	)
+	(fp_line
+		(start 2.159 -3.937)
+		(end 2.159 -4.699)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0dd60d77-ab05-42c7-8d53-b03fc28a194d")
+	)
+	(fp_line
+		(start 2.159 4.191)
+		(end 2.159 3.556)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61c922a7-ff7d-4727-8f18-f9a4c6680a69")
+	)
+	(fp_line
+		(start -2.1082 -4.5466)
+		(end 2.0574 -4.5466)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "27e13da6-e7dd-4e93-b271-bfe9fa070d13")
+	)
+	(fp_line
+		(start -2.1082 4.0386)
+		(end -2.1082 -4.5466)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dc2b8761-1042-4b62-b8c2-2909b5756730")
+	)
+	(fp_line
+		(start 2.0574 -4.5466)
+		(end 2.0574 4.0386)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "03eb1f1c-a661-437e-a851-f2b2d4261b73")
+	)
+	(fp_line
+		(start 2.0574 4.0386)
+		(end -2.1082 4.0386)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "666ed1cf-3e1b-464f-912c-8a0fad2b94e5")
+	)
+	(pad "1" smd rect
+		(at -1.27 5.08)
+		(size 0.508 1.778)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "cf630e3f-d002-4e75-a3d2-7f203ec32122")
+	)
+	(pad "2" smd rect
+		(at 0 5.08)
+		(size 0.508 1.778)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "092b255f-0f29-4f3d-adb5-2da39f03013b")
+	)
+	(pad "3" smd rect
+		(at 1.27 5.08)
+		(size 0.508 1.778)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "486e7633-3d22-4260-b712-146b1db69768")
+	)
+	(pad "NC" smd rect
+		(at 0 -5.842)
+		(size 2.54 2.286)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "8e109384-454e-4953-9839-1fc873c62600")
+	)
+	(embedded_fonts no)
+)

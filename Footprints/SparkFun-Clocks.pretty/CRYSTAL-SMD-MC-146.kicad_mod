@@ -1,0 +1,153 @@
+(footprint "CRYSTAL-SMD-MC-146"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "7x1.5mm MC-146 Flat Lead SMD Crystal\n\nhttps://support.epson.biz/td/api/doc_check.php?dl=brief_MC-156_en.pdf Example Datasheet")
+	(property "Reference" "REF**"
+		(at 3.81 -1.851 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "120976f4-1839-46b0-8959-5629e6831577")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "CRYSTAL-SMD-MC-146"
+		(at 3.81 0.327 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "80c40ce3-88e4-434f-b436-35d0624f0d4f")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2077e768-192d-4943-b5e4-1187841b789a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f23433d8-4bd3-46b7-b14f-9048ede68458")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0.35 -1.7)
+		(end 7.05 -1.7)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "96444f18-15c0-4aae-baec-08bc94f2a2b6")
+	)
+	(fp_line
+		(start 7.05 0.2)
+		(end 0.35 0.2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "06d77f9f-c6ee-4a2f-aada-7427a5de6241")
+	)
+	(fp_line
+		(start 0.35 -1.5)
+		(end 0.35 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a862e3c-5471-49d5-bf4a-0cf20599d5b5")
+	)
+	(fp_line
+		(start 0.35 0)
+		(end 7.05 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cd6d9dd9-20d1-43ed-9345-488947842ef7")
+	)
+	(fp_line
+		(start 7.05 -1.5)
+		(end 0.35 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "29022e0d-f713-4677-943e-febbeadd8ba6")
+	)
+	(fp_line
+		(start 7.05 0)
+		(end 7.05 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3f346200-9739-4aac-9c70-48b10b174a56")
+	)
+	(pad "NC1" smd rect
+		(at 6.9 -1.2)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "e97e29cf-5530-4b36-b163-d5492f964524")
+	)
+	(pad "NC2" smd rect
+		(at 6.9 -0.3)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "c6b6a6f4-6fbb-4e23-9e5a-f2e66750fd34")
+	)
+	(pad "P$1" smd rect
+		(at 0.6 -0.3)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "85b0f5fb-fbb6-4df2-9144-391a9e0b5d50")
+	)
+	(pad "P$2" smd rect
+		(at 0.6 -1.2)
+		(size 1.2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "bbe41594-ec52-4d8a-9845-6145e65ac32c")
+	)
+	(embedded_fonts no)
+)

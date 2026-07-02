@@ -1,0 +1,213 @@
+(footprint "MOLEX-1X3_LOCK"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "PTH - 3 Pin Vertical Molex Polarized Header Pins are offset 0.005\" from center to lock pins in place during soldering.\n\nDatasheet referenced for footprint:http://www.4uconnector.com/online/object/4udrawing/01932.pdf  4UCONN part # 01932\n\nSpecifications:\n\n• Pin count:3\n• Pin pitch:0.1\"\n\nExample device(s):\n\n• CONN_03")
+	(property "Reference" "REF**"
+		(at 1.143 -3.429 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a788e6de-e00a-42eb-a79f-9ecbf14c2645")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "MOLEX-1X3_LOCK"
+		(at 0.889 2.794 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "45dac2ef-c7c3-435a-9a42-e7e979174d1d")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b9200964-07fc-4f07-a921-eb8025082fba")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c60a8659-c038-4b29-930b-5ee49637c906")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.27 -3.048)
+		(end -1.27 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a547bc9-338b-4f3d-9165-b86499c8e52a")
+	)
+	(fp_line
+		(start 0 1.27)
+		(end 5.08 1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ce7f0ae2-8a76-495b-a1cb-8cffdc0bbe3a")
+	)
+	(fp_line
+		(start 0 2.54)
+		(end -1.27 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "176f47a7-ba5a-491a-81fc-b7ebc2c345df")
+	)
+	(fp_line
+		(start 0 2.54)
+		(end 0 1.27)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e6b788ee-ec68-4fd1-b893-a3c9d7e78fab")
+	)
+	(fp_line
+		(start 5.08 1.27)
+		(end 5.08 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ecde297-e084-4288-9bf9-e4b6bd2c2c36")
+	)
+	(fp_line
+		(start 5.08 2.54)
+		(end 0 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6af141c8-bd58-4658-a2fb-d29ef8a86bff")
+	)
+	(fp_line
+		(start 6.35 -3.048)
+		(end -1.27 -3.048)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0a7fb13a-0f2e-45da-a058-a6462928122f")
+	)
+	(fp_line
+		(start 6.35 -3.048)
+		(end 6.35 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "867e2318-db6d-4ed0-a19c-e7736d151fec")
+	)
+	(fp_line
+		(start 6.35 2.54)
+		(end 5.08 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2bab2a50-065a-43ca-b00f-59a486ac6a7b")
+	)
+	(fp_poly
+		(pts
+			(xy -0.2921 0.2921) (xy 0.2921 0.2921) (xy 0.2921 -0.2921) (xy -0.2921 -0.2921)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "aba293aa-fe9b-4dde-a52d-1d7a55c3340a")
+	)
+	(fp_poly
+		(pts
+			(xy 2.2479 0.2921) (xy 2.8321 0.2921) (xy 2.8321 -0.2921) (xy 2.2479 -0.2921)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "20adda1c-cfe1-403b-897b-32825528739f")
+	)
+	(fp_poly
+		(pts
+			(xy 4.7879 0.2921) (xy 5.3721 0.2921) (xy 5.3721 -0.2921) (xy 4.7879 -0.2921)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "2f50c45d-a974-499a-ae1c-5cacc7d123f9")
+	)
+	(pad "1" thru_hole rect
+		(at 0 -0.127)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "9145836f-b976-4b8f-ade9-83af31aec6ea")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0.127)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "21707d69-ea79-44ef-b28e-4c01069e5013")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 -0.127)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "bef6afbf-1627-4d91-941d-b44962ee1122")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,95 @@
+(footprint "INDUCTOR_SDR1307"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SDR1307 series footprint\n\nFootprint based on recommendation from https://www.bourns.com/pdfs/SDR1307.pdf here.")
+	(property "Reference" "REF**"
+		(at 0 -7.246 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b64adfa6-14f6-4f05-96e5-dbb7555a4d62")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "INDUCTOR_SDR1307"
+		(at 0 7.23 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "71e82fbf-094d-42a6-86bc-6b779a3b1bab")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8ff330a-a416-4b15-98c3-9cc5ec1fbf9e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b00514d0-1419-4ea1-99d2-112f4a2474bc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.5 -1.5)
+		(end -6.5 1.5)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85d64283-38ee-4437-9037-2eab5d2ee46d")
+	)
+	(fp_line
+		(start 6.5 -1.5)
+		(end 6.5 1.5)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1f614b98-4238-4a46-b4ca-b639041fff0a")
+	)
+	(pad "P$1" smd rect
+		(at 0 -4.6)
+		(size 14 4.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "cc7aa60e-8924-410a-bfb9-1074998d9a9b")
+	)
+	(pad "P$2" smd rect
+		(at 0 4.6)
+		(size 14 4.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "aa3acbf1-090d-4b13-92c1-b0698c75e4d3")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,269 @@
+(footprint "TACTILE_SWITCH_SMD_6.0X3.5MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Momentary Switch (Pushbutton) - SPST - SMD, 6.0 x 3.5 mm\n\nNormally-open (NO) SPST momentary switches (buttons, pushbuttons).\n\nhttps://www.sparkfun.com/datasheets/Components/1101.pdf Datasheet")
+	(property "Reference" "REF**"
+		(at 0 -1.905 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cfdc82ef-1b3b-45a1-90e7-3026645e6b99")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "TACTILE_SWITCH_SMD_6.0X3.5MM"
+		(at 0 1.905 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "298457c4-129d-49c8-8b07-165484e293a4")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6568e36-9f2b-4a0c-97af-2b6eeb77e6dd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "60e130e6-dbef-46f2-bb30-1640ab3aac89")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3 -1.1)
+		(end -3 -1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9d622996-c6b3-4db1-b45a-071be152f3e3")
+	)
+	(fp_line
+		(start -3 1.5)
+		(end -3 1.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee98d54e-bd3a-4cce-9592-2485ccf3d90f")
+	)
+	(fp_line
+		(start -2.75 -1.75)
+		(end 2.75 -1.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0e0c7874-53ba-4de4-bd1f-82115695c9f0")
+	)
+	(fp_line
+		(start -1.5 -0.75)
+		(end 1.5 -0.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "81d97942-9cff-4dae-ae06-a1555d34b14a")
+	)
+	(fp_line
+		(start -1.5 0.75)
+		(end -1.5 -0.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ba7582e-1574-4d6f-8dda-638d6bed3a2d")
+	)
+	(fp_line
+		(start 1.5 0.75)
+		(end -1.5 0.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e1b554b7-f7a3-48d5-91c2-7bf8345de819")
+	)
+	(fp_line
+		(start 1.5 0.75)
+		(end 1.5 -0.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae243597-6cda-4327-88f0-9201d5f167cf")
+	)
+	(fp_line
+		(start 2.75 1.75)
+		(end -2.75 1.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b2364ba1-864a-4605-9798-b30c96930295")
+	)
+	(fp_line
+		(start 3 -1.1)
+		(end 3 -1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b997fb2c-7216-4939-bf5a-e74dd25b7bfb")
+	)
+	(fp_line
+		(start 3 1.5)
+		(end 3 1.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3a8575bf-4356-459c-b663-c3088887a1fc")
+	)
+	(fp_arc
+		(start -3 -1.5)
+		(mid -2.926777 -1.676777)
+		(end -2.75 -1.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "78287902-637e-42e0-bea2-a4f5d1dbd47a")
+	)
+	(fp_arc
+		(start -2.75 1.75)
+		(mid -2.926777 1.676777)
+		(end -3 1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "934144e8-de32-4dac-9fe1-1886b9197a4a")
+	)
+	(fp_arc
+		(start 2.75 -1.75)
+		(mid 2.926777 -1.676777)
+		(end 3 -1.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d04bf9d5-6d7f-4e98-971e-0e921d513d51")
+	)
+	(fp_arc
+		(start 3 1.5)
+		(mid 2.926777 1.676777)
+		(end 2.75 1.75)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5787b4ae-84d2-47ed-a4dd-de51822550b6")
+	)
+	(fp_line
+		(start -3 -1.1)
+		(end -3 1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2f3dab83-7227-471b-80c0-8c6537c94ed6")
+	)
+	(fp_line
+		(start -2 0)
+		(end -1 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "97fbca66-140d-4a5e-a481-871b07e99782")
+	)
+	(fp_line
+		(start -1 0)
+		(end 0.1 -0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c7460525-e196-4eac-989a-a2f65b9006c8")
+	)
+	(fp_line
+		(start 0.3 0)
+		(end 2 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "062b37a1-3db5-4e83-9c63-783ad1fa780e")
+	)
+	(fp_line
+		(start 3 -1.1)
+		(end 3 1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "342eabc7-f48a-45f3-b919-035337f9575d")
+	)
+	(pad "1" smd rect
+		(at -3.15 0 180)
+		(size 2.3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "fe3d98e2-7287-4101-bb1a-d71d07634318")
+	)
+	(pad "2" smd rect
+		(at 3.15 0 180)
+		(size 2.3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "ea14390c-178c-4be6-b069-90e3b58241d8")
+	)
+	(embedded_fonts no)
+)

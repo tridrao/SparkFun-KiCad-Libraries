@@ -1,0 +1,196 @@
+(footprint "JST-3-PTH"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "JST 3 Pin Right Angle Plated Through Hole\n\nSpecifications:\n\n• Pin count:3\n• Pin pitch:2mm\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• CONN_03")
+	(property "Reference" "REF**"
+		(at -1.397 -3.429 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ce36fbfd-381a-457c-bb24-2ab99ff4a610")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "JST-3-PTH"
+		(at -1.651 -2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c371362b-620e-4be5-b96a-9008d64bddbf")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "708c8944-bc8f-4af3-9750-a4d847062f53")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "30b6303f-cc3a-43ba-bb8b-038e3ccf9a40")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.95 -6)
+		(end 3.95 -6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4f4c78a-883c-4cbd-aa04-c24f67a60a23")
+	)
+	(fp_line
+		(start -3.95 1.6)
+		(end -3.95 -6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bb02b4f2-7538-4cba-8ed3-28bf91282e22")
+	)
+	(fp_line
+		(start -3.95 1.6)
+		(end -3.3 1.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "21920a2d-bbda-4fb9-a5ca-2e9ea8515861")
+	)
+	(fp_line
+		(start -3.3 1.6)
+		(end -3.3 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dcc9676e-4898-492f-a96d-62bf69ef2ff3")
+	)
+	(fp_line
+		(start 3.3 1.6)
+		(end 3.3 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "57e37f3d-54dc-4813-9b74-3d7a6b0624b9")
+	)
+	(fp_line
+		(start 3.95 -6)
+		(end 3.95 1.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bb8f78d1-fa18-42b6-b417-599af0990ca7")
+	)
+	(fp_line
+		(start 3.95 1.6)
+		(end 3.3 1.6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4da6caf-24fb-4900-833d-257ecb3d6f46")
+	)
+	(fp_text user "+"
+		(at -2.4 -0.67 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "df2938a6-87dd-4621-861b-4e7945b9d401")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "-"
+		(at -0.4 -0.67 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "30373ae3-fb90-4b62-8050-570a8e128288")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "S"
+		(at 1.7 -0.87 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f05c7c66-c6cb-4c7e-b5bb-9cefc887e56f")
+		(effects
+			(font
+				(size 0.736 0.736)
+				(thickness 0.064)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2 0)
+		(size 1.6 1.6)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "409fab32-c6a3-4bc4-80d5-102e762b36a4")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "53eec34f-bd43-46d6-9ba6-c3adabe34059")
+	)
+	(pad "3" thru_hole circle
+		(at 2 0)
+		(size 1.6 1.6)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "a5458841-11ef-418b-8d7b-15f67be4ae08")
+	)
+	(embedded_fonts no)
+)

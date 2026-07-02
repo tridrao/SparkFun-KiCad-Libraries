@@ -1,0 +1,86 @@
+(footprint "1X01_POGOPIN_HOLE_0.58_DIA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pogo Pin Hole - 0.58\"\n\nSpecifications:\n\n• Pin count:1\n• Pin pitch:0.58\"\n\nExample device(s):\n\n• CONN_01")
+	(property "Reference" "REF**"
+		(at -1.27 -1.143 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5fd1fbc5-e7a2-4136-9e84-afdb3e14cd9b")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "1X01_POGOPIN_HOLE_0.58_DIA"
+		(at -1.27 1.778 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c4a059e4-e402-4ee0-857e-b1e851610f97")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5aff8b8b-8c84-48c0-855a-0bbf993e9536")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "291cffc8-96f2-4f02-a1b3-a6de04a2c165")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 0.635 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d86b0e76-e3b6-4fb9-a42a-524165f4bf75")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1.4732 1.4732)
+		(drill 1.4732)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ff79d4a4-7a91-4c98-b421-d76975f4dc26")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0 90)
+		(size 0.8128 0.8128)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(zone_connect 2)
+		(thermal_bridge_angle 0)
+		(uuid "c7e5d1b7-dc41-44dc-b4cb-ab6169db2a89")
+	)
+	(embedded_fonts no)
+)

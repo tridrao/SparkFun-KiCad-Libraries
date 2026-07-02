@@ -1,0 +1,165 @@
+(footprint "EIA6032-NOM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Metric Size Code EIA 6032-25 Median (Nominal) Land Protrusion http://www.kemet.com/Lists/ProductCatalog/Attachments/254/KEM_T2005_T491.pdf")
+	(property "Reference" "REF**"
+		(at 0 -1.27 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5438010c-854f-4fab-90d6-0fb18a725498")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "EIA6032-NOM"
+		(at 0 1.27 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "850d38af-64bc-489a-85c9-b6fe76f9f3df")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44d4a3ed-55c9-436e-ae43-de1a7dd2a36f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "721a802e-957f-405c-8c30-c36605c9efed")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 3.91 -1)
+		(end 3.91 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "935cc53c-d601-4dc2-bd8d-f52886635941")
+	)
+	(fp_line
+		(start -3.91 -1.5)
+		(end -3.91 1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5776ee08-c5f3-4403-9f98-bfbb439880a0")
+	)
+	(fp_line
+		(start -3.91 -1.5)
+		(end -2 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "665e138a-7c5e-403a-bac5-05e0a7866970")
+	)
+	(fp_line
+		(start -3.91 1.5)
+		(end -2 1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0e2ca611-e7fc-467e-871e-80841de1bda6")
+	)
+	(fp_line
+		(start 2 -1.5)
+		(end 3.5 -1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "16821c9b-4776-48e4-88bd-8459fd6715ef")
+	)
+	(fp_line
+		(start 3.5 -1.5)
+		(end 3.91 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a9b0842d-3e6c-4f0e-bb9e-86c0b11aec8f")
+	)
+	(fp_line
+		(start 3.5 1.5)
+		(end 2 1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b03c607c-db71-4ae1-a020-42a531738397")
+	)
+	(fp_line
+		(start 3.91 -1)
+		(end 3.91 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6677deca-c5f9-42d2-958e-fc131ffa0d96")
+	)
+	(fp_line
+		(start 3.91 1)
+		(end 3.5 1.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9c49d133-cea5-4e0b-9c2c-4e1b72bef93c")
+	)
+	(pad "A" smd rect
+		(at 2.47 0 180)
+		(size 2.37 2.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "a74295de-716e-4cda-aabd-a07958899472")
+	)
+	(pad "C" smd rect
+		(at -2.47 0 180)
+		(size 2.37 2.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "800b0fb7-35d4-4cd1-af17-b3a094f1c0c6")
+	)
+	(embedded_fonts no)
+)

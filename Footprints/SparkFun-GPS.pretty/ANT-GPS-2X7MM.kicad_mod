@@ -1,0 +1,185 @@
+(footprint "ANT-GPS-2X7MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "GPS Chip Antenna - 7.0 x 2.0 x 0.8 mm\n\n7.0 x 2.0 x 0.8 mm package\n\nPackage used for Johanson 1575AT43A40 GPS Antenna\n\nhttps://www.sparkfun.com/datasheets/GPS/JTI_Antenna-1575AT43A40_2006-09.pdf Example Datasheet")
+	(property "Reference" "REF**"
+		(at 0 -1.243 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "73775a15-ff80-4e47-ab0a-d14963de05ec")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "ANT-GPS-2X7MM"
+		(at 0 1.243 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cdaab6ce-e17f-478b-a615-7dd6331ae614")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69c2753d-9e80-41f2-b642-891ffdc8d372")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "49402b00-c77c-4045-97eb-be74ef609d9b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.1 -1)
+		(end -4.1 1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2e16ab33-85d8-4325-a1e2-0ce960178914")
+	)
+	(fp_line
+		(start -2.7 -1.1)
+		(end 2.7 -1.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a93a88ee-8b19-4f7e-866d-fad3bc28d24e")
+	)
+	(fp_line
+		(start -2.7 1.1)
+		(end 2.7 1.1)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dec86232-f267-46d5-af27-173042a2794d")
+	)
+	(fp_line
+		(start -2.6 -0.3)
+		(end -2.6 0.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0f4154db-e841-42b1-85e0-0e04fbd82367")
+	)
+	(fp_line
+		(start -2.6 0.3)
+		(end -1.6 0.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "89297e89-5244-4e01-8865-161a1e7a8db9")
+	)
+	(fp_line
+		(start -1.6 -0.3)
+		(end -2.6 -0.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9becb49c-56b6-4f5a-a0ec-11c335e29573")
+	)
+	(fp_line
+		(start -1.6 0.3)
+		(end -1.6 -0.3)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bc44b2f6-d703-4278-9887-e4b3fa68964c")
+	)
+	(fp_line
+		(start -3.5 -1)
+		(end 3.5 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "52e6c0c4-d9ac-4001-ae38-ba8bde0f58d5")
+	)
+	(fp_line
+		(start -3.5 1)
+		(end -3.5 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ce0180eb-e2a4-49b5-bebb-809be8353866")
+	)
+	(fp_line
+		(start 3.5 -1)
+		(end 3.5 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6d78a5bf-a23e-46c7-a76a-2a5740673e41")
+	)
+	(fp_line
+		(start 3.5 1)
+		(end -3.5 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5083b289-8986-4029-8bbd-6c336a7f42ac")
+	)
+	(pad "1" smd rect
+		(at -3.4 0 90)
+		(size 2 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "f4c0e00d-3d38-408c-9443-eaf59f8e2853")
+	)
+	(pad "NC" smd rect
+		(at 3.4 0 90)
+		(size 2 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "3cec2691-cb72-4c79-9b17-dffe563af8e9")
+	)
+	(embedded_fonts no)
+)

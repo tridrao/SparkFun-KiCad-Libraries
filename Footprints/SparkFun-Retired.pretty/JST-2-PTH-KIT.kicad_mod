@@ -1,0 +1,237 @@
+(footprint "JST-2-PTH-KIT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "JST 2 Pin Right Angle Plated Through  Hole - KIT tDocu indicate polarity for connections that match SparkFun LiPo battery terminations.\nThis package has a smaller diameter top stop mask, which doesn't cover the diameter of the pad.\nThis means only the bottom side of the pads' copper will be exposed. You'll only be able to solder to the bottom side.\n\nSpecifications:\n\n• Pin count: 2\n• Pin pitch:2mm\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• CONN_02")
+	(property "Reference" "REF**"
+		(at -1.27 -5.27 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "81b82d2b-d856-4c03-a548-1f2bedf63ab8")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "JST-2-PTH-KIT"
+		(at -1.27 -4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "656c809c-2f22-4930-9717-ce5c365fdb19")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4c3ada15-52cd-4034-9afc-f005415205d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43ba7038-1bef-41b9-948e-88b88ebfbd07")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.865584 -0.324507) (xy -0.746119 -0.244683) (xy -0.647462 -0.006504) (xy -0.675493 0.134416)
+			(xy -0.755317 0.253881) (xy -0.993479 0.352531) (xy -1.134426 0.324571) (xy -1.248428 0.248428) (xy -1.324571 0.134426)
+			(xy -1.348786 0.012356) (xy -1.286505 0) (xy -1.348783 -0.012369) (xy -1.32454 -0.134419) (xy -1.248398 -0.248396)
+			(xy -1.134422 -0.324539) (xy -0.999991 -0.351242)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "ecae4479-47ad-418a-a04f-8ba0a91f7f76")
+	)
+	(fp_poly
+		(pts
+			(xy 1.134416 -0.324507) (xy 1.253881 -0.244683) (xy 1.352538 -0.006504) (xy 1.324507 0.134416) (xy 1.244683 0.253881)
+			(xy 1.012631 0.35) (xy 0.993762 0.35) (xy 0.865573 0.324571) (xy 0.751571 0.248428) (xy 0.675427 0.134426)
+			(xy 0.651214 0.012355) (xy 0.713497 0) (xy 0.651217 -0.012371) (xy 0.675461 -0.13442) (xy 0.751603 -0.248396)
+			(xy 0.865579 -0.324538) (xy 1.000008 -0.351242)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "10b755bf-ecde-447e-99bd-58a028dc6915")
+	)
+	(fp_poly
+		(pts
+			(xy -0.812499 -0.699763) (xy -0.637776 -0.62739) (xy -0.487738 -0.512262) (xy -0.37261 -0.362224)
+			(xy -0.300237 -0.187501) (xy -0.2761 -0.004162) (xy -0.2761 0.004085) (xy -0.299739 0.187119) (xy -0.371613 0.361744)
+			(xy -0.48627 0.511791) (xy -0.639268 0.629623) (xy -0.993152 0.724994) (xy -1.185255 0.700109) (xy -1.360439 0.627956)
+			(xy -1.51097 0.512909) (xy -1.626584 0.362814) (xy -1.699399 0.187905) (xy -1.716463 0.059967) (xy -1.732198 0.058937)
+			(xy -1.724454 0.00006) (xy -1.732314 -0.058865) (xy -1.716566 -0.05991) (xy -1.699785 -0.187502)
+			(xy -1.627423 -0.362241) (xy -1.512292 -0.512291) (xy -1.358854 -0.630022) (xy -1.004231 -0.725005)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "e7f9d87e-f520-4434-a45f-6aacae20395d")
+	)
+	(fp_poly
+		(pts
+			(xy 1.187501 -0.699763) (xy 1.362224 -0.62739) (xy 1.512262 -0.512262) (xy 1.62739 -0.362224) (xy 1.699763 -0.187501)
+			(xy 1.724438 -0.000079) (xy 1.700262 0.187118) (xy 1.628387 0.361744) (xy 1.51373 0.51179) (xy 1.360733 0.629623)
+			(xy 1.010907 0.7239) (xy 0.998403 0.7239) (xy 0.814744 0.700109) (xy 0.63956 0.627956) (xy 0.489029 0.512909)
+			(xy 0.373415 0.362814) (xy 0.3006 0.187904) (xy 0.283535 0.059966) (xy 0.267802 0.058936) (xy 0.275545 0.00006)
+			(xy 0.267686 -0.058865) (xy 0.283433 -0.05991) (xy 0.300215 -0.187504) (xy 0.372578 -0.362241) (xy 0.487708 -0.512291)
+			(xy 0.641147 -0.630021) (xy 0.995769 -0.725005)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "a70a1d8e-8a93-47c7-acf6-2e3a3b74d47f")
+	)
+	(fp_line
+		(start -3 -6)
+		(end 3 -6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b4bef7e0-abb9-4a7e-ab45-6b8eb87a7068")
+	)
+	(fp_line
+		(start -3 1.8)
+		(end -3 -6)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b9ec7bbb-6458-467a-a087-84b110b344bc")
+	)
+	(fp_line
+		(start -2 0)
+		(end -2 1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71f13301-fef9-461b-b3e2-08c6483c6080")
+	)
+	(fp_line
+		(start -2 1.8)
+		(end -3 1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6eed7da0-e5ef-40b9-aca0-6627e17fe2e3")
+	)
+	(fp_line
+		(start 2 1.8)
+		(end 2 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "82ba6f85-3d32-489d-be5f-ecae7a8e491b")
+	)
+	(fp_line
+		(start 3 -6)
+		(end 3 1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cc459d5c-22d1-4a2f-ab6c-fa3dd683d279")
+	)
+	(fp_line
+		(start 3 1.8)
+		(end 2 1.8)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "af72da07-819a-4c98-9bac-1b49c3773732")
+	)
+	(fp_text user "-"
+		(at -1.4 -0.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6ce23efb-a623-425a-8cf3-04b8a81b41cc")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "+"
+		(at 0.6 -0.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9961de41-5fdc-4a2d-a821-0d406385b60e")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -1 0)
+		(size 1.4478 1.4478)
+		(drill 0.7)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "9c43a76c-e65e-4aa6-b248-8f138888d0c9")
+	)
+	(pad "2" thru_hole circle
+		(at 1 0)
+		(size 1.4478 1.4478)
+		(drill 0.7)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "2ba14dc7-7172-4801-8e4b-2abc38516421")
+	)
+	(embedded_fonts no)
+)

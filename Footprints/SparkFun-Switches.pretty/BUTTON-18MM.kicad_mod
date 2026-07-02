@@ -1,0 +1,95 @@
+(footprint "BUTTON-18MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Magnetic Metal Snaps\n\n18mm diameter snaps that couple together very strongly (must be pried apart), rotate freely on the axis, and are electrically conductive. Overall connection resistance is less than 200 miliOhm. Snaps will couple when closer than 10mm.\n\nSparkFun Products\n\n• https://www.sparkfun.com/products/8682 Magnetic Snap 18mm (WRL-08682)")
+	(property "Reference" "REF**"
+		(at 0 -9.525 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "deae5f96-7274-489e-8671-d0442a94c8d6")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "BUTTON-18MM"
+		(at 0 -8.89 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7ad0ceda-72cc-43aa-8e0d-182235fbb755")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dafbeedc-d0fb-4fed-a362-553b8137b604")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43c4945d-76d7-40bb-a86c-a1d9a66d3f5d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 9.25 0)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "eccb9a6f-0929-4671-b919-2d6f59915276")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8fdd6ebf-b0d0-40f5-be22-949b88e132df")
+	)
+	(pad "1" thru_hole circle
+		(at -5.5 0)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "86e39904-ae87-4d83-9e47-1f6c3897dbb4")
+	)
+	(pad "2" thru_hole circle
+		(at 5.5 0)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "a26ac784-9cdc-4ea4-b81c-990c4f46d85b")
+	)
+	(embedded_fonts no)
+)

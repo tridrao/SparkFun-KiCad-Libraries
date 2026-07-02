@@ -1,0 +1,141 @@
+(footprint "PHOTOCELL"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CdS Photocounductive Photocell (PTH)\n\nhttps://cdn.sparkfun.com/datasheets/Sensors/LightImaging/isl29125.pdf Datasheet\n\nSpecifications:\n\n• Pin Count: 2\n• Dimensions: 4.3 x 5.1 x 2.4 mm (body height)\n• Pitch: 3.4 mm\n\nDevices Using:\n\n• PHOTOCELL")
+	(property "Reference" "REF**"
+		(at 0 -2.159 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "417d5927-8e82-4281-8ca6-1c09cf981aa5")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "PHOTOCELL"
+		(at 0 2.159 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c4f96924-edce-40db-a751-e4b01ad9fede")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f904b941-5713-4959-a244-65bf42a11554")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d5796af-7d45-4028-b769-5e7a51be1491")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1 -2)
+		(end 1 -2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f2d862df-e215-4b3b-b53f-9736eb5224b6")
+	)
+	(fp_line
+		(start 1 2)
+		(end -1 2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b95548d0-5bfb-4ef7-a2c6-fe6d5efebf87")
+	)
+	(fp_arc
+		(start -2.299999 -0.899999)
+		(mid -1.830277 -1.663054)
+		(end -1 -2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e8bfeeff-a77c-4426-af34-ee9f69eee9bd")
+	)
+	(fp_arc
+		(start -1 2)
+		(mid -1.830294 1.663074)
+		(end -2.3 0.9)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c0a1b65-7cb5-4f44-be62-a6978a7411e8")
+	)
+	(fp_arc
+		(start 1 -2)
+		(mid 1.830294 -1.663074)
+		(end 2.3 -0.9)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5cabc495-66ad-4e24-a064-590d409e75fb")
+	)
+	(fp_arc
+		(start 2.299999 0.899999)
+		(mid 1.830277 1.663054)
+		(end 1 2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9da25387-7242-4172-952e-add9f50e3de3")
+	)
+	(pad "1" thru_hole circle
+		(at -2 0)
+		(size 1.6764 1.6764)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "52ffbe49-8e50-4384-9602-c49f32c9eb4f")
+	)
+	(pad "2" thru_hole circle
+		(at 2 0)
+		(size 1.6764 1.6764)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "b21d4bc4-a449-4953-9404-c06b4995eff4")
+	)
+	(embedded_fonts no)
+)

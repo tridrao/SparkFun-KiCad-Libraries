@@ -1,0 +1,277 @@
+(footprint "RF-LINK_TX"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "RF Link Transmitter, PTH Package\n\nThese RF transmitter easily fit into a breadboard and work well with microcontrollers to create a very simple wireless data link.\n\nhttps://www.sparkfun.com/products/10534 SparkFun Product\n\nhttp://cdn.sparkfun.com/datasheets/Wireless/General/TWS-BS-3_433.92MHz_ASK_RF_Transmitter_Module_Data_Sheet.pdf Datasheet")
+	(property "Reference" "REF**"
+		(at 0 -2.327 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8251d4e2-b6aa-40f4-9ae8-dd4796aed0ac")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "RF-LINK_TX"
+		(at 0 3.627 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e8c5af28-f1f2-4c4d-a449-497af9c4f12c")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8ea20c6b-350a-4dbb-aeae-b753b1a22dab")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ca4802ff-fef3-44c5-9782-9e6263e24455")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.352 -2.127)
+		(end -5.352 3.427)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "31f57bc0-fb3c-43e7-b008-43743b4b9be4")
+	)
+	(fp_line
+		(start -5.352 3.427)
+		(end 5.352 3.427)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7532fe9b-382c-45a8-9ae1-df29224fd446")
+	)
+	(fp_line
+		(start 5.352 -2.127)
+		(end -5.352 -2.127)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "021b9b7a-a11b-4ec4-ab84-9b4d27076b4f")
+	)
+	(fp_line
+		(start 5.352 3.427)
+		(end 5.352 -2.127)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "989b397f-a5ed-4c76-9792-c604da6a4413")
+	)
+	(fp_line
+		(start -5.225 -2)
+		(end -5.225 3.3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0979a671-471e-4ed3-8d41-41f0c329abd9")
+	)
+	(fp_line
+		(start -5.225 3.3)
+		(end 5.225 3.3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f8d381e1-0e9e-44aa-95a9-9a552e268408")
+	)
+	(fp_line
+		(start 5.225 -2)
+		(end -5.225 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1ec3bf85-6dde-4d78-ab8d-0c0e2b412a21")
+	)
+	(fp_line
+		(start 5.225 3.3)
+		(end 5.225 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "21a7f66c-97a6-4cdb-b754-423f1c0b8bb0")
+	)
+	(fp_poly
+		(pts
+			(xy -4.064 0.254) (xy -3.556 0.254) (xy -3.556 -0.254) (xy -4.064 -0.254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "4d9ca76a-4d4e-40a0-9418-46739c397888")
+	)
+	(fp_poly
+		(pts
+			(xy -1.524 0.254) (xy -1.016 0.254) (xy -1.016 -0.254) (xy -1.524 -0.254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "13c78f34-793e-4ab2-a572-79d0140d0fdd")
+	)
+	(fp_poly
+		(pts
+			(xy 1.016 0.254) (xy 1.524 0.254) (xy 1.524 -0.254) (xy 1.016 -0.254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "e29e1b0a-9ed2-4ac4-9534-91fcfc65440d")
+	)
+	(fp_poly
+		(pts
+			(xy 3.556 0.254) (xy 4.064 0.254) (xy 4.064 -0.254) (xy 3.556 -0.254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "02e71df8-ae07-485e-bc8d-1b802a0d7b09")
+	)
+	(fp_text user "GND"
+		(at -3.81 1.016 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e6bf9985-0ebe-4dfe-8b06-8dcc7caca8f7")
+		(effects
+			(font
+				(size 0.69088 0.69088)
+				(thickness 0.12192)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "DIN"
+		(at -1.27 1.143 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0e1710d8-a472-4a89-8046-1f39979a0a54")
+		(effects
+			(font
+				(size 0.69088 0.69088)
+				(thickness 0.12192)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "VCC"
+		(at 1.27 1.016 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "7320daa8-dbbf-4809-8e43-360238be93bf")
+		(effects
+			(font
+				(size 0.69088 0.69088)
+				(thickness 0.12192)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "ANT"
+		(at 3.81 1.016 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e9a1148f-2718-44e3-8cdc-9d2d0abc05ea")
+		(effects
+			(font
+				(size 0.69088 0.69088)
+				(thickness 0.12192)
+			)
+			(justify right)
+		)
+	)
+	(pad "ANT" thru_hole circle
+		(at 3.81 0.127 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "e1677570-699a-4989-affc-f77051710e63")
+	)
+	(pad "DATA" thru_hole circle
+		(at -1.27 0.127 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "16314c84-6466-490d-9f9c-854a6285b5f9")
+	)
+	(pad "GND" thru_hole rect
+		(at -3.81 -0.127 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "32ca9d98-5785-45db-9d0b-329a008b00ef")
+	)
+	(pad "VCC" thru_hole circle
+		(at 1.27 -0.127 90)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "938ac0d4-5bb7-4e01-8c52-a3965268a1e5")
+	)
+	(embedded_fonts no)
+)

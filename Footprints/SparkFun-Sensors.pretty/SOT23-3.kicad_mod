@@ -1,0 +1,174 @@
+(footprint "SOT23-3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "3-Pin Small-Outline Transistor (SOT-23)\n\nhttp://ww1.microchip.com/downloads/en/DeviceDoc/20001942F.pdf Datasheet\n\nSpecifications:\n\n• Pin Count: 3\n• Area: 2.9 x 2.3 x 1.0 mm\n• Pitch: 0.95 mm\n\nDevices Using:\n\n• MCP9700")
+	(property "Reference" "REF**"
+		(at -1.651 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f8186ba0-348c-4502-b3ea-c4206ce7c69f")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "SOT23-3"
+		(at 1.651 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3eaad67f-2bca-4aa1-ab50-11b152b1c9a8")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "37cba027-fcf6-4298-9b82-770b74f14e4b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "90d5e542-8d4d-4013-a95c-2804bc3d196a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.527 -0.7635)
+		(end -1.527 0.735)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "49f379c5-4f48-4092-911e-5d8fb87ca28b")
+	)
+	(fp_line
+		(start -0.673 -0.7635)
+		(end -1.527 -0.7635)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3acfea1a-69f8-4fbc-8bd1-e296aa03d318")
+	)
+	(fp_line
+		(start -0.3175 0.762)
+		(end 0.3175 0.762)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7eb8546e-4d4e-4615-8cb4-e2896e582ac2")
+	)
+	(fp_line
+		(start 0.673 -0.7635)
+		(end 1.527 -0.7635)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a285deea-5779-48b9-9b02-74e2952b379f")
+	)
+	(fp_line
+		(start 1.527 -0.7635)
+		(end 1.527 0.735)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "286bd630-384b-4288-94c8-82b8a6360dd0")
+	)
+	(fp_line
+		(start -1.4224 -0.6604)
+		(end 1.4224 -0.6604)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2c66ea15-9c5e-4397-ab56-ab34c32c15a3")
+	)
+	(fp_line
+		(start -1.4224 0.6604)
+		(end -1.4224 -0.6604)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8b5541a1-1198-4661-9576-2a38d5675e54")
+	)
+	(fp_line
+		(start 1.4224 -0.6604)
+		(end 1.4224 0.6604)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ffcbfa24-8c27-40ae-bd27-a34387016090")
+	)
+	(fp_line
+		(start 1.4224 0.6604)
+		(end -1.4224 0.6604)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aa77af5b-aa5d-4a56-822f-4bab57445596")
+	)
+	(pad "1" smd rect
+		(at -0.95 1)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "d9d22fa1-37d1-45d4-a096-ad67fc217652")
+	)
+	(pad "2" smd rect
+		(at 0.95 1)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "a94804ec-795d-4212-9404-2d92625eacfd")
+	)
+	(pad "3" smd rect
+		(at 0 -1.1)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "384bee8b-755d-42f8-93ab-bd01813ffbe2")
+	)
+	(embedded_fonts no)
+)

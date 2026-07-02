@@ -1,0 +1,144 @@
+(footprint "LED_10MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "LED 10mm PTH\n\n10 mm, round\n\nSpecifications:\n\n• Pin count: 2\n• Pin pitch: 0.2inch\n• Diameter: 10mm\n\nExample device(s):\n\n• LED")
+	(property "Reference" "REF**"
+		(at 0 -5.715 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "536ba37d-9ace-464d-9a2c-9528429936f3")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "LED_10MM"
+		(at 0 5.715 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8f17afa4-65c1-4aef-aa33-3e8cd335fd35")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3768b84e-7b40-426f-a86d-2b447b42d4fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d658a09-9268-445c-8476-6e79a1e82422")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5 -2)
+		(end -5 2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e7e9f205-105e-4061-961c-c1ffcbe7a064")
+	)
+	(fp_arc
+		(start -5 -1.999999)
+		(mid 5.499952 0)
+		(end -5 2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5e7dd220-38b5-4673-82ca-48b0e3ff4b08")
+	)
+	(fp_line
+		(start -5 -2)
+		(end -5 2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "a268bc46-6489-44a4-ba42-6a971eefadae")
+	)
+	(fp_line
+		(start -5 -2)
+		(end -5 2)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5b16c50c-8332-4cd4-b0ee-39e0ce57c70a")
+	)
+	(fp_text user "S"
+		(at -2.921 -2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c132bc8a-793a-4b44-94a6-5651e71e0669")
+		(effects
+			(font
+				(size 0.8636 0.8636)
+				(thickness 0.1524)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "L"
+		(at 2.159 -2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ca03a633-42cd-449a-9b67-1fc6b60b94df")
+		(effects
+			(font
+				(size 0.8636 0.8636)
+				(thickness 0.1524)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "A" thru_hole circle
+		(at 2.54 0)
+		(size 3.7 3.7)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "3e3ac88f-d799-44d8-9735-ebb4bb373fbb")
+	)
+	(pad "C" thru_hole circle
+		(at -2.54 0)
+		(size 3.7 3.7)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "7245a569-b839-4f18-859f-613da87d9235")
+	)
+	(embedded_fonts no)
+)

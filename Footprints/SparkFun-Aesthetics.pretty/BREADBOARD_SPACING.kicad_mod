@@ -1,0 +1,204 @@
+(footprint "BREADBOARD_SPACING"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Breadboard Spacing\n\nStandard breadboard spacing, including power rails and a 30mil gap between row sets.\n\nDevices using:\n\n• BREADBOARD_PATTERN")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "5a2d1748-e97b-4e63-8201-3f041552cbbf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6e716eae-8d6a-4e5c-bf1c-f96f453d37a9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8eec35e1-9e8c-454d-99ed-81d903cecd2d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a612054e-51bc-4b83-bd31-2bd5d4941f14")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -24.13 -1.27)
+		(end -24.13 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "808f8053-6e79-4fa4-912b-ce5162eb1291")
+	)
+	(fp_line
+		(start -21.59 -1.27)
+		(end -21.59 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a18f34cc-1362-4ec1-913e-c371a6cda64e")
+	)
+	(fp_line
+		(start -13.97 -1.27)
+		(end -13.97 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d37503af-fd2e-46d5-9cb5-9cf91bead980")
+	)
+	(fp_line
+		(start -11.43 -1.27)
+		(end -11.43 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aa03f259-54a7-4c10-8393-3d3408df81e3")
+	)
+	(fp_line
+		(start -8.89 -1.27)
+		(end -8.89 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8b920f35-9245-488f-992e-502103c69e16")
+	)
+	(fp_line
+		(start -6.35 -1.27)
+		(end -6.35 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9b7af703-0b57-4cc5-8568-9c34cad89fc4")
+	)
+	(fp_line
+		(start -3.81 -1.27)
+		(end -3.81 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bbaac17d-e9bf-4636-b52a-18d92352e20a")
+	)
+	(fp_line
+		(start 3.81 -1.27)
+		(end 3.81 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "db843292-b8d1-4b9c-a0f7-73b7c877537c")
+	)
+	(fp_line
+		(start 6.35 -1.27)
+		(end 6.35 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6c1659ef-5aad-4b6f-848c-0ffe5b043423")
+	)
+	(fp_line
+		(start 8.89 -1.27)
+		(end 8.89 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "62156abe-10bd-485d-9726-1170da1543c1")
+	)
+	(fp_line
+		(start 11.43 -1.27)
+		(end 11.43 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4641f07e-42fb-4593-a0ec-6e72710a7fe8")
+	)
+	(fp_line
+		(start 13.97 -1.27)
+		(end 13.97 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4e2a2f51-fc0f-4967-90f4-e5a979fe7158")
+	)
+	(fp_line
+		(start 21.59 -1.27)
+		(end 21.59 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b8c35f64-85d8-4212-b006-4d8779212076")
+	)
+	(fp_line
+		(start 24.13 -1.27)
+		(end 24.13 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ba2cfa5f-abfb-4c0f-b20a-32db708cc9a2")
+	)
+	(fp_text user "Breadboard row spacing:"
+		(at 0 -1.905 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0bccd5ea-cad6-4d96-8b0b-6d0e310cac4d")
+		(effects
+			(font
+				(size 1.0795 1.0795)
+				(thickness 0.1905)
+			)
+			(justify bottom)
+		)
+	)
+	(embedded_fonts no)
+)

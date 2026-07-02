@@ -1,0 +1,97 @@
+(footprint "LIPO-110"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "110mAh Lithium Polymer (LiPo) Battery Outline\n\nhttp://cdn.sparkfun.com/datasheets/Prototyping/spe-00-DTP401525-110mah-en-1.0ver.pdf Datasheet\n\nDevices Using\n\n• LIPO-OUTLINE")
+	(property "Reference" "REF**"
+		(at -0.254 -7.62 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a5867df1-0c82-4060-805b-a87c9b337287")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "LIPO-110"
+		(at 0.254 -7.62 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b8600dcb-345e-47a1-ad44-557b0128d465")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c626797-3994-41eb-9a0c-04ff30d85e61")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56902182-6ce0-4436-81b8-b1130c566aa9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -15.5)
+		(end 25 -15.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d2d7c1f4-ca1e-4ae1-aec3-4ff42cd9861f")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0 -15.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9b831abd-4f77-4e4f-bd5a-91360f0e3cbf")
+	)
+	(fp_line
+		(start 25 -15.5)
+		(end 25 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "310f8f5a-06f5-466e-9004-9d03fdac85e5")
+	)
+	(fp_line
+		(start 25 0)
+		(end 0 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bfbe030c-46a6-46ad-b518-026811ae4a5c")
+	)
+	(embedded_fonts no)
+)
